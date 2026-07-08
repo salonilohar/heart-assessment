@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The HEART Framework — Leadership Assessment</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="ledger-mark"><span>Epitude · HEART Framework · 100 Items</span></div>
+
+<header class="hero">
+  <div class="eyebrow">Leadership Intelligence Assessment</div>
+  <h1>The HEART Framework</h1>
+  <p class="lede">
+    A structured, hundred-item evaluation of the five intelligences that shape how leaders think,
+    feel, act, reflect, and orient toward meaning — Head, Emotional, Action, Reflective, and Transcendent.
+    Your responses build a standardized profile across all five dimensions.
+  </p>
+</header>
+
+<div class="pillar-grid">
+  <div class="pillar"><div class="letter">H</div><h4>Head</h4><p>Critical &amp; analytical thinking under real constraints.</p></div>
+  <div class="pillar"><div class="letter">E</div><h4>Emotional</h4><p>Self-awareness, regulation, and empathy in pressure moments.</p></div>
+  <div class="pillar"><div class="letter">A</div><h4>Action</h4><p>Judgment translated into decisive, situational behavior.</p></div>
+  <div class="pillar"><div class="letter">R</div><h4>Reflective</h4><p>Strategic thinking, systems awareness, intellectual humility.</p></div>
+  <div class="pillar"><div class="letter">T</div><h4>Transcendent</h4><p>Values clarity and orientation toward meaning and purpose.</p></div>
+</div>
+
+<div class="container">
+
+  <dl class="info-block">
+    <dt>Duration</dt>
+    <dd id="duration-text">60 minutes, timed from your first question</dd>
+  </dl>
+  <dl class="info-block">
+    <dt>Format</dt>
+    <dd>100 items across five sections — multiple-choice, situational judgment, and self-rated scales</dd>
+  </dl>
+  <dl class="info-block">
+    <dt>Before you begin</dt>
+    <dd>Find a quiet, uninterrupted stretch of time. There are no right answers on the self-rated items — answer as you actually are, not as you'd like to be seen. The clock runs continuously and submits automatically at zero.</dd>
+  </dl>
+
+  <h2 style="margin-top:48px; font-size:20px;">Enter your details to begin</h2>
+  <form id="intake-form" style="margin-top:20px; max-width:440px;">
+    <div style="margin-bottom:16px;">
+      <label style="font-family:var(--font-mono); font-size:11px; text-transform:uppercase; letter-spacing:0.08em; color:var(--ink-soft);">Full name</label><br>
+      <input type="text" id="taker-name" required style="width:100%; padding:12px 14px; margin-top:6px; border:1px solid var(--paper-dim); border-radius:var(--radius); font-family:var(--font-body); font-size:15px;">
+    </div>
+    <div style="margin-bottom:16px;">
+      <label style="font-family:var(--font-mono); font-size:11px; text-transform:uppercase; letter-spacing:0.08em; color:var(--ink-soft);">Email</label><br>
+      <input type="email" id="taker-email" required style="width:100%; padding:12px 14px; margin-top:6px; border:1px solid var(--paper-dim); border-radius:var(--radius); font-family:var(--font-body); font-size:15px;">
+    </div>
+    <div style="margin-bottom:28px;">
+      <label style="font-family:var(--font-mono); font-size:11px; text-transform:uppercase; letter-spacing:0.08em; color:var(--ink-soft);">Organization <span style="opacity:0.6;">(optional)</span></label><br>
+      <input type="text" id="taker-org" style="width:100%; padding:12px 14px; margin-top:6px; border:1px solid var(--paper-dim); border-radius:var(--radius); font-family:var(--font-body); font-size:15px;">
+    </div>
+    <button type="submit" class="btn btn-primary" style="width:100%; padding:16px;">Begin Assessment →</button>
+  </form>
+</div>
+
+<script>
+  fetch('data/scoring-config.json').then(r => r.json()).then(cfg => {
+    document.getElementById('duration-text').textContent = `${cfg.timerMinutes} minutes, timed from your first question`;
+  });
+
+  document.getElementById('intake-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    const taker = {
+      name: document.getElementById('taker-name').value.trim(),
+      email: document.getElementById('taker-email').value.trim(),
+      org: document.getElementById('taker-org').value.trim()
+    };
+    sessionStorage.setItem('heart_taker_info', JSON.stringify(taker));
+    // clear any stale prior attempt state so a new taker starts clean
+    sessionStorage.removeItem('heart_assessment_answers');
+    sessionStorage.removeItem('heart_assessment_end_time');
+    window.location.href = 'test.html';
+  });
+</script>
+
+</body>
+</html>

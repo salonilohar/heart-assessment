@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HEART Assessment — Your Report</title>
+<link rel="stylesheet" href="css/styles.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.4/chart.umd.min.js"></script>
+</head>
+<body>
+
+<div class="ledger-mark"><span>Epitude · HEART Framework · Report</span></div>
+
+<div id="report-root">
+  <div style="padding:80px; text-align:center; color:var(--ink-soft);">Preparing your report…</div>
+</div>
+
+<script src="js/scoring-engine.js"></script>
+<script src="js/report-renderer.js"></script>
+<script src="js/sheets-submit.js"></script>
+<script>
+(async function() {
+  const payloadRaw = sessionStorage.getItem('heart_last_result');
+  if (!payloadRaw) {
+    document.getElementById('report-root').innerHTML =
+      '<div style="padding:80px; text-align:center;"><h2>No assessment result found</h2><p style="margin-top:12px;"><a href="index.html" class="btn btn-primary" style="display:inline-block; margin-top:16px; text-decoration:none;">Start the assessment</a></p></div>';
+    return;
+  }
+  const payload = JSON.parse(payloadRaw);
+  const [config, reportText] = await Promise.all([
+    fetch('data/scoring-config.json').then(r => r.json()),
+    fetch('data/report-text.json').then(r => r.json())
+  ]);
+
+  const report = ReportRenderer.buildReport(payload.result, config, reportText);
+  const root = document.getElementById('report-root');
+
+  function bandPillHtml(band, colorVar) {
+    return `<span class="band-pill" style="background:var(${colorVar})">${band}</span>`;
+  }
+
+  const sectionRowsHtml = report.sectionDetails.map(s => `
+    <tr>
+      <td>
+        <span class="sec-label">${s.label}</span>
+        <span class="sec-sub">${s.subtitle}</span>
+      </td>
+      <td style="width:160px;">
+        <div class="score-bar-track">
+          <div class="score-bar-fill" style="width:${s.score}%; background:var(${s.colorVar});"></div>
+        </div>
+      </td>
+      <td style="font-family:var(--font-mono); font-size:16px; width:60px;">${s.score}</td>
+      <td style="width:150px;">${bandPillHtml(s.band, s.colorVar)}</td>
+    </tr>
+  `).join('');
+
+  const strengthsHtml = report.strengths.map(s => `<li><strong>${s.label}:</strong> ${s.headline}</li>`).join('');
+  const growthHtml = report.growthAreas.map(s => `<li><strong>${s.label}:</strong> ${s.headline}</li>`).join('');
+
+  const sectionNarrativeHtml = report.sectionDetails.map(s => `
+    <div style="margin-bottom:28px; padding-bottom:28px; border-bottom:1px solid var(--paper-dim);">
+      <div style="display:flex; align-items:center; gap:12px; margin-bottom:8px;">
+        <h3 style="font-size:19px;">${s.label}</h3>
+        ${bandPillHtml(s.band, s.colorVar)}
+        <span style="font-family:var(--font-mono); color:var(--ink-soft); font-size:13px;">${s.score} / 100</span>
+      </div>
+      <p style="font-weight:600; margin-bottom:6px;">${s.headline}</p>
+      <p style="color:var(--ink-soft); font-size:14.5px; line-height:1.65; max-width:70ch;">${s.body}</p>
+    </div>
+  `).join('');
+
+  root.innerHTML = `
+    <div class="report-header">
+      <div>
+        <div style="font-family:var(--font-mono); font-size:12px; letter-spacing:0.15em; text-transform:uppercase; color:var(--bronze-light); margin-bottom:10px;">
+          HEART Composite Profile — ${escapeHtml(payload.taker.name)}
+        </div>
+        <div class="composite-score">${report.composite.score}</div>
+        <div class="composite-band">${report.composite.band}</div>
+      </div>
+      <div style="max-width:360px; color:rgba(246,244,238,0.8); font-size:14.5px; line-height:1.6;">
+        <p style="font-weight:600; color:#fff; margin-bottom:6px;">${report.composite.headline}</p>
+        <p>${report.composite.body}</p>
+      </div>
+    </div>
+
+    <div class="report-section">
+      <h2>Section Breakdown</h2>
+      <table class="score-table">
+        <thead><tr><th>Dimension</th><th>Score</th><th></th><th>Band</th></tr></thead>
+        <tbody>${sectionRowsHtml}</tbody>
+      </table>
+      <div style="max-width:640px; margin: 32px auto 0;">
+        <canvas id="radar-chart"></canvas>
+      </div>
+    </div>
+
+    <div class="report-section">
+      <h2>Strengths &amp; Development Areas</h2>
+      <div class="two-col">
+        <div class="strength-card">
+          <h4>Relative Strengths</h4>
+          <ul>${strengthsHtml}</ul>
+        </div>
+        <div class="growth-card">
+          <h4>Development Priorities</h4>
+          <ul>${growthHtml}</ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="report-section">
+      <h2>Dimension-by-Dimension Interpretation</h2>
+      ${sectionNarrativeHtml}
+    </div>
+
+    <div class="report-section">
+      <h2>Response Validity</h2>
+      <div class="validity-note ${report.validity.reviewRecommended ? 'flagged' : ''}">
+        ${report.validity.message}
+      </div>
+      <p style="font-size:12.5px; color:var(--ink-soft); margin-top:14px;">
+        Completeness: ${report.completeness.answered} of ${report.completeness.total} items answered (${report.completeness.percent}%).
+      </p>
+    </div>
+
+    <div class="report-section no-print" style="display:flex; gap:14px;">
+      <button class="btn btn-secondary" onclick="window.print()">Print / Save as PDF</button>
+      <a href="index.html" class="btn btn-primary" style="text-decoration:none; display:inline-flex; align-items:center;">Start a New Assessment</a>
+    </div>
+  `;
+
+  // Radar chart
+  const ctx = document.getElementById('radar-chart');
+  new Chart(ctx, {
+    type: 'radar',
+    data: {
+      labels: report.sectionDetails.map(s => s.label.replace(' Intelligence', '')),
+      datasets: [{
+        label: 'Standardized Score',
+        data: report.sectionDetails.map(s => s.score),
+        backgroundColor: 'rgba(176, 141, 87, 0.18)',
+        borderColor: '#b08d57',
+        borderWidth: 2,
+        pointBackgroundColor: '#12213a',
+        pointRadius: 4
+      }]
+    },
+    options: {
+      scales: {
+        r: {
+          min: 0, max: 100,
+          ticks: { stepSize: 20, backdropColor: 'transparent', color: '#8a8a80' },
+          grid: { color: '#e6e1d3' },
+          angleLines: { color: '#e6e1d3' },
+          pointLabels: { font: { size: 13, family: 'Inter' }, color: '#1a1a18' }
+        }
+      },
+      plugins: { legend: { display: false } }
+    }
+  });
+
+  function escapeHtml(str) {
+    const div = document.createElement('div');
+    div.textContent = str || '';
+    return div.innerHTML;
+  }
+
+  // Send to Google Sheets (fire-and-forget; does not block report display)
+  if (window.submitToSheet) {
+    window.submitToSheet(payload, report);
+  }
+})();
+</script>
+
+</html>

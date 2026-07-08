@@ -1,0 +1,80 @@
+{
+  "_comment_for_editor": "This file controls ALL scoring math. Max raw scores below are computed from the ACTUAL 100 items (verified by script), not from the summary table in the source document, which had a documented inconsistency (see README section 'Known source document discrepancy'). If you add/edit/remove questions in questions.json, you MUST recompute maxRaw for that section (sum of maxPoints across all items in that section) and update it here, or scores will be wrong.",
+
+  "sections": {
+    "H": {
+      "label": "Head Intelligence",
+      "subtitle": "Critical & Analytical Thinking",
+      "maxRaw": 20,
+      "weight": 0.20,
+      "itemCount": 20
+    },
+    "E": {
+      "label": "Emotional Intelligence",
+      "subtitle": "Self-Awareness, Regulation & Empathy",
+      "maxRaw": 80,
+      "weight": 0.25,
+      "itemCount": 20
+    },
+    "A": {
+      "label": "Action Intelligence",
+      "subtitle": "Situational Judgment",
+      "maxRaw": 60,
+      "weight": 0.20,
+      "itemCount": 20
+    },
+    "R": {
+      "label": "Reflective Intelligence",
+      "subtitle": "Strategic & Systems Thinking",
+      "maxRaw": 48,
+      "weight": 0.20,
+      "itemCount": 20
+    },
+    "T": {
+      "label": "Transcendent Intelligence",
+      "subtitle": "Spiritual & Values Intelligence",
+      "maxRaw": 80,
+      "weight": 0.15,
+      "itemCount": 20
+    }
+  },
+
+  "_comment_weights": "Weights must sum to 1.0. They are taken directly and unambiguously from the source document's stated formula: H(0.20)+E(0.25)+A(0.20)+R(0.20)+T(0.15).",
+
+  "standardizationFormula": "standardizedScore = (rawScore / maxRaw) * 100",
+  "compositeFormula": "composite = sum(standardizedScore[section] * weight[section]) for all sections",
+
+  "interpretationBands": [
+    { "min": 0,  "max": 39,  "label": "Developmental" },
+    { "min": 40, "max": 59,  "label": "Emerging" },
+    { "min": 60, "max": 74,  "label": "Proficient" },
+    { "min": 75, "max": 89,  "label": "Advanced" },
+    { "min": 90, "max": 100, "label": "Transformational" }
+  ],
+
+  "likertScale": {
+    "1": "Never / Strongly Disagree",
+    "2": "Rarely / Disagree",
+    "3": "Sometimes / Neutral",
+    "4": "Often / Agree",
+    "5": "Always / Strongly Agree"
+  },
+
+  "validity": {
+    "flagThreshold": 2,
+    "_comment": "For each validity pair, both items are Likert 1-5 and SHOULD move together (both high or both low). We compute abs(scoreA - scoreB) for each pair. If the difference is >= flagThreshold for a pair, that pair is flagged. flagThreshold=2 means e.g. answering '5' on one and '2' or lower on its pair triggers a flag. If 2 or more pairs are flagged, the whole profile gets a 'Review Recommended' validity notice on the report (this count-of-flagged-pairs threshold is also editable below).",
+    "pairsFlaggedForReviewThreshold": 2
+  },
+
+  "_comment_validity_pairs": "These are the matched Likert item pairs from the source document that should move together. To add/remove a pair, edit the array below — each item needs 'pair' (two question ids from questions.json) and a human-readable 'note'.",
+  "_validityPairs": [
+    { "pair": ["E-03", "E-17"], "note": "Composure under exposure vs de-escalation under provocation" },
+    { "pair": ["E-04", "E-12"], "note": "Self-management under pressure vs trigger awareness" },
+    { "pair": ["R-05", "R-15"], "note": "Intellectual openness vs intellectual humility" },
+    { "pair": ["R-05", "R-18"], "note": "Intellectual openness vs cognitive flexibility" },
+    { "pair": ["R-15", "R-18"], "note": "Intellectual humility vs cognitive flexibility" },
+    { "pair": ["T-03", "T-17"], "note": "Values-based integrity vs inner compass clarity" }
+  ],
+
+  "timerMinutes": 60
+}

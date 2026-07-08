@@ -1,0 +1,2941 @@
+[
+  {
+    "id": "H-01",
+    "section": "H",
+    "format": "MCQ",
+    "stem": "All strategic communicators communicate vision clearly. Aryan communicates vision clearly. What follows?",
+    "subconstruct": "Deductive Reasoning",
+    "scoringKey": "Best response: B. 1pt for B",
+    "tests": "Avoids 'affirming the consequent' logical fallacy",
+    "referenceBase": "Watson-Glaser CTAD Inference",
+    "lowerScoreSignal": "A=fallacy; C=false negative; D=new unsupported claim",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Aryan is a strategic communicator",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Aryan may or may not be one — cannot be determined",
+        "points": 1
+      },
+      {
+        "letter": "C",
+        "text": "Aryan is not one",
+        "points": 0
+      },
+      {
+        "letter": "D",
+        "text": "Aryan is a great speaker, hence a leader",
+        "points": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "maxPoints": 1
+  },
+  {
+    "id": "H-02",
+    "section": "H",
+    "format": "MCQ",
+    "stem": "A score went 62→74→68 over 3 quarters. Claim: 'performance has improved overall.' Valid?",
+    "subconstruct": "Data Interpretation",
+    "scoringKey": "Best response: C. 1pt for C",
+    "tests": "Distinguishes point comparison from trend reading",
+    "referenceBase": "SHL Numerical Reasoning",
+    "lowerScoreSignal": "A/B ignore full picture; D avoidant",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yes, Q2>Q1",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "No, Q3<Q2",
+        "points": 0
+      },
+      {
+        "letter": "C",
+        "text": "Partially — net gain Q1-Q3 but trend reversed",
+        "points": 1
+      },
+      {
+        "letter": "D",
+        "text": "Cannot determine without benchmarks",
+        "points": 0
+      }
+    ],
+    "correctAnswer": "C",
+    "maxPoints": 1
+  },
+  {
+    "id": "H-03",
+    "section": "H",
+    "format": "MCQ",
+    "stem": "'Wellbeing investment raises productivity, so wellbeing spend is ALWAYS profitable.' Strongest critique?",
+    "subconstruct": "Argument Analysis",
+    "scoringKey": "Best response: B. 1pt for B",
+    "tests": "Identifies overgeneralization fallacy",
+    "referenceBase": "Watson-Glaser Evaluating Arguments",
+    "lowerScoreSignal": "A=false; C=valid but weaker; D=practical not logical",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Wellbeing doesn't affect productivity",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Overgeneralizes a conditional finding into an absolute rule",
+        "points": 1
+      },
+      {
+        "letter": "C",
+        "text": "Profit isn't the only success measure",
+        "points": 0
+      },
+      {
+        "letter": "D",
+        "text": "Some orgs can't afford it",
+        "points": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "maxPoints": 1
+  },
+  {
+    "id": "H-04",
+    "section": "H",
+    "format": "MCQ",
+    "stem": "5 people take 10 days. How many days for 2 people, equal productivity?",
+    "subconstruct": "Numerical Reasoning",
+    "scoringKey": "Best response: B. 1pt for B",
+    "tests": "Inverse proportion (work=people×days)",
+    "referenceBase": "SHL Verify Numerical",
+    "lowerScoreSignal": "A=inverse error; C/D=arbitrary",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "4",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "25",
+        "points": 1
+      },
+      {
+        "letter": "C",
+        "text": "20",
+        "points": 0
+      },
+      {
+        "letter": "D",
+        "text": "15",
+        "points": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "maxPoints": 1
+  },
+  {
+    "id": "H-05",
+    "section": "H",
+    "format": "MCQ",
+    "stem": "Sales dropped 30% in Q3 after a Q2 incentive scheme. Manager blames the scheme. Main flaw?",
+    "subconstruct": "Causal Reasoning",
+    "scoringKey": "Best response: B. 1pt for B",
+    "tests": "Correlation≠causation (post hoc fallacy)",
+    "referenceBase": "Kahneman; Watson-Glaser",
+    "lowerScoreSignal": "A/C/D=unsupported leaps",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Drops are always internal",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Timing correlation treated as causation, alternatives unexplored",
+        "points": 1
+      },
+      {
+        "letter": "C",
+        "text": "Scheme was poorly designed",
+        "points": 0
+      },
+      {
+        "letter": "D",
+        "text": "Q3 is typically slow",
+        "points": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "maxPoints": 1
+  },
+  {
+    "id": "H-06",
+    "section": "H",
+    "format": "MCQ",
+    "stem": "No risk-averse people take bold initiatives. Some bold initiatives fail. Most valid conclusion?",
+    "subconstruct": "Syllogistic Reasoning",
+    "scoringKey": "Best response: B. 1pt for B",
+    "tests": "Multi-premise syllogism chaining",
+    "referenceBase": "Aristotelian Logic",
+    "lowerScoreSignal": "A/D unsupported; C=normative leap",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Risk-averse people never fail",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Some non-risk-averse people experience spectacular failure",
+        "points": 1
+      },
+      {
+        "letter": "C",
+        "text": "Bold initiatives should be avoided",
+        "points": 0
+      },
+      {
+        "letter": "D",
+        "text": "Risk-averse people always succeed",
+        "points": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "maxPoints": 1
+  },
+  {
+    "id": "H-07",
+    "section": "H",
+    "format": "MCQ",
+    "stem": "Engagement=72, industry avg=68. 'Significantly more engaged' — valid?",
+    "subconstruct": "Statistical Thinking",
+    "scoringKey": "Best response: B. 1pt for B",
+    "tests": "Statistical vs practical significance",
+    "referenceBase": "SHL Inductive Reasoning",
+    "lowerScoreSignal": "A=naive; C/D=irrelevant framing",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yes, any above-average is meaningful",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "No — 4pts may not be statistically/practically significant without variance data",
+        "points": 1
+      },
+      {
+        "letter": "C",
+        "text": "Yes, 72 is strong",
+        "points": 0
+      },
+      {
+        "letter": "D",
+        "text": "No, 72 is low absolute",
+        "points": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "maxPoints": 1
+  },
+  {
+    "id": "H-08",
+    "section": "H",
+    "format": "MCQ",
+    "stem": "Consultant recommends Strategy X — 3 successful firms used it. Key weakness?",
+    "subconstruct": "Survivorship Bias",
+    "scoringKey": "Best response: A. 1pt for A",
+    "tests": "Survivorship bias detection",
+    "referenceBase": "Taleb 'Black Swan'",
+    "lowerScoreSignal": "B unsupported; C false; D secondary",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sample too small / ignores failures using same strategy",
+        "points": 1
+      },
+      {
+        "letter": "B",
+        "text": "Should recommend Y instead",
+        "points": 0
+      },
+      {
+        "letter": "C",
+        "text": "Successful firms don't need strategy",
+        "points": 0
+      },
+      {
+        "letter": "D",
+        "text": "Focuses on outcome not causal isolation",
+        "points": 0
+      }
+    ],
+    "correctAnswer": "A",
+    "maxPoints": 1
+  },
+  {
+    "id": "H-09",
+    "section": "H",
+    "format": "MCQ",
+    "stem": "If LEAD=MFBE (each letter+1), what is HEART?",
+    "subconstruct": "Pattern Application",
+    "scoringKey": "Best response: A. 1pt for A",
+    "tests": "Rule extraction + consistent application",
+    "referenceBase": "SHL Inductive Reasoning",
+    "lowerScoreSignal": "B/C/D=one-letter errors",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "IFBSU",
+        "points": 1
+      },
+      {
+        "letter": "B",
+        "text": "IFBST",
+        "points": 0
+      },
+      {
+        "letter": "C",
+        "text": "HFBSU",
+        "points": 0
+      },
+      {
+        "letter": "D",
+        "text": "IFBRU",
+        "points": 0
+      }
+    ],
+    "correctAnswer": "A",
+    "maxPoints": 1
+  },
+  {
+    "id": "H-10",
+    "section": "H",
+    "format": "MCQ",
+    "stem": "A before B,D. B before C. C before D. Durations A3,B2,C4,D1. Min total time?",
+    "subconstruct": "Sequential Logic",
+    "scoringKey": "Best response: A. 1pt for A",
+    "tests": "Critical path under sequential constraints",
+    "referenceBase": "PMI CPM",
+    "lowerScoreSignal": "B/C/D ignore full chain",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "10 days",
+        "points": 1
+      },
+      {
+        "letter": "B",
+        "text": "9",
+        "points": 0
+      },
+      {
+        "letter": "C",
+        "text": "8",
+        "points": 0
+      },
+      {
+        "letter": "D",
+        "text": "6",
+        "points": 0
+      }
+    ],
+    "correctAnswer": "A",
+    "maxPoints": 1
+  },
+  {
+    "id": "H-11",
+    "section": "H",
+    "format": "MCQ",
+    "stem": "Satisfaction: A8.2 B7.9 C8.4 D7.6. Revenue%: A15 B35 C10 D40. Priority for improvement?",
+    "subconstruct": "Multi-Variable Priority",
+    "scoringKey": "Best response: C. 1pt for C",
+    "tests": "Integrates 2 data dimensions for judgment",
+    "referenceBase": "BCG Matrix logic",
+    "lowerScoreSignal": "A/B/D miss the risk intersection",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "A",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "C",
+        "points": 0
+      },
+      {
+        "letter": "C",
+        "text": "D — low satisfaction + high revenue = highest risk",
+        "points": 1
+      },
+      {
+        "letter": "D",
+        "text": "B",
+        "points": 0
+      }
+    ],
+    "correctAnswer": "C",
+    "maxPoints": 1
+  },
+  {
+    "id": "H-12",
+    "section": "H",
+    "format": "MCQ",
+    "stem": "All on-time PMs got bonuses. Kavita got no bonus. Infer?",
+    "subconstruct": "Contrapositive Reasoning",
+    "scoringKey": "Best response: B. 1pt for B",
+    "tests": "Contrapositive logic (P→Q means ¬Q→¬P)",
+    "referenceBase": "Watson-Glaser Deduction",
+    "lowerScoreSignal": "A/C/D overreach",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Kavita isn't a PM",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Kavita wasn't on time",
+        "points": 1
+      },
+      {
+        "letter": "C",
+        "text": "Kavita performed poorly overall",
+        "points": 0
+      },
+      {
+        "letter": "D",
+        "text": "Kavita won't be promoted",
+        "points": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "maxPoints": 1
+  },
+  {
+    "id": "H-13",
+    "section": "H",
+    "format": "MCQ",
+    "stem": "'4-day week → higher satisfaction → we should implement it.' Logical gap?",
+    "subconstruct": "Logical Gap",
+    "scoringKey": "Best response: B. 1pt for B",
+    "tests": "Unstated assumption identification",
+    "referenceBase": "Watson-Glaser Assumptions",
+    "lowerScoreSignal": "A false; C practical; D unsupported universal",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Satisfaction isn't important",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Assumes satisfaction→positive org outcome without evidence of the link",
+        "points": 1
+      },
+      {
+        "letter": "C",
+        "text": "Too expensive",
+        "points": 0
+      },
+      {
+        "letter": "D",
+        "text": "All employees want it",
+        "points": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "maxPoints": 1
+  },
+  {
+    "id": "H-14",
+    "section": "H",
+    "format": "MCQ",
+    "stem": "Output +20% after training, was 50/week. Now?",
+    "subconstruct": "Percentage Reasoning",
+    "scoringKey": "Best response: B. 1pt for B",
+    "tests": "Percentage application",
+    "referenceBase": "SHL Verify Foundation",
+    "lowerScoreSignal": "A=flat add; C/D=arithmetic errors",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "70",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "60",
+        "points": 1
+      },
+      {
+        "letter": "C",
+        "text": "65",
+        "points": 0
+      },
+      {
+        "letter": "D",
+        "text": "55",
+        "points": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "maxPoints": 1
+  },
+  {
+    "id": "H-15",
+    "section": "H",
+    "format": "MCQ",
+    "stem": "Study: morning coffee → 15% more productive. Manager: free coffee will boost team 15%. Flaw?",
+    "subconstruct": "Research Interpretation",
+    "scoringKey": "Best response: B. 1pt for B",
+    "tests": "Correlation-causation + ecological fallacy",
+    "referenceBase": "Kahneman",
+    "lowerScoreSignal": "A/C/D unsupported",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Coffee is unnecessary expense",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Assumes causation + applies group finding universally",
+        "points": 1
+      },
+      {
+        "letter": "C",
+        "text": "15% isn't meaningful",
+        "points": 0
+      },
+      {
+        "letter": "D",
+        "text": "Study likely flawed",
+        "points": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "maxPoints": 1
+  },
+  {
+    "id": "H-16",
+    "section": "H",
+    "format": "MCQ",
+    "stem": "If authentic+decisive → above-avg performance. Team A performs above-avg. Definitely true?",
+    "subconstruct": "Necessary vs Sufficient",
+    "scoringKey": "Best response: B. 1pt for B",
+    "tests": "Necessary vs sufficient conditions",
+    "referenceBase": "Watson-Glaser Inference",
+    "lowerScoreSignal": "A assumes only path; C/D arbitrary split",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Leader is authentic+decisive",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "May be, or other factors explain it — cannot assume only path",
+        "points": 1
+      },
+      {
+        "letter": "C",
+        "text": "Authentic but not decisive",
+        "points": 0
+      },
+      {
+        "letter": "D",
+        "text": "Decisive but not authentic",
+        "points": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "maxPoints": 1
+  },
+  {
+    "id": "H-17",
+    "section": "H",
+    "format": "MCQ",
+    "stem": "New system: speed +10%, errors +25%. Net effect on quality?",
+    "subconstruct": "Trade-off Analysis",
+    "scoringKey": "Best response: B. 1pt for B",
+    "tests": "Asymmetric trade-off reasoning",
+    "referenceBase": "ISO 25010 Quality Framework",
+    "lowerScoreSignal": "A assumes symmetry; C arbitrary; D excessive avoidance",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Positive — speed outweighs errors",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Negative — error cost likely exceeds speed gain",
+        "points": 1
+      },
+      {
+        "letter": "C",
+        "text": "Neutral, balances out",
+        "points": 0
+      },
+      {
+        "letter": "D",
+        "text": "Cannot determine",
+        "points": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "maxPoints": 1
+  },
+  {
+    "id": "H-18",
+    "section": "H",
+    "format": "MCQ",
+    "stem": "Sales: 100,90,105,95,110,? Most likely June value?",
+    "subconstruct": "Trend Extrapolation",
+    "scoringKey": "Best response: A. 1pt for A",
+    "tests": "Alternating-pattern recognition",
+    "referenceBase": "SHL Inductive Reasoning",
+    "lowerScoreSignal": "B/C/D assume linear continuation",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "100",
+        "points": 1
+      },
+      {
+        "letter": "B",
+        "text": "115",
+        "points": 0
+      },
+      {
+        "letter": "C",
+        "text": "120",
+        "points": 0
+      },
+      {
+        "letter": "D",
+        "text": "105",
+        "points": 0
+      }
+    ],
+    "correctAnswer": "A",
+    "maxPoints": 1
+  },
+  {
+    "id": "H-19",
+    "section": "H",
+    "format": "MCQ",
+    "stem": "'Competitors cut headcount, so should we.' Key hidden assumption?",
+    "subconstruct": "Assumption Identification",
+    "scoringKey": "Best response: C. 1pt for C",
+    "tests": "Hidden causal assumption isolation",
+    "referenceBase": "McKinsey MECE",
+    "lowerScoreSignal": "A too absolute; B/D less precise",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Headcount cuts always improve competitiveness",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Competitor moves are always worth copying",
+        "points": 0
+      },
+      {
+        "letter": "C",
+        "text": "Cost-cutting is THE driver of their competitiveness — unproven",
+        "points": 1
+      },
+      {
+        "letter": "D",
+        "text": "Staying competitive = matching competitors exactly",
+        "points": 0
+      }
+    ],
+    "correctAnswer": "C",
+    "maxPoints": 1
+  },
+  {
+    "id": "H-20",
+    "section": "H",
+    "format": "MCQ",
+    "stem": "Tasks: A(urgent+imp) B(urgent,not imp) C(not urgent+imp) D(neither) E(urgent+imp). Best order?",
+    "subconstruct": "Priority Framework",
+    "scoringKey": "Best response: A. 1pt for A",
+    "tests": "Eisenhower Matrix application",
+    "referenceBase": "MSCEIT (Mayer-Salovey-Caruso), Goleman's Emotional Competence Inventory, Bar-On EQ-i 2.0",
+    "lowerScoreSignal": "B/C/D misorder priority logic",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "A,E,C,B,D",
+        "points": 1
+      },
+      {
+        "letter": "B",
+        "text": "A,E,B,C,D",
+        "points": 0
+      },
+      {
+        "letter": "C",
+        "text": "B,A,E,C,D",
+        "points": 0
+      },
+      {
+        "letter": "D",
+        "text": "A,B,C,E,D",
+        "points": 0
+      }
+    ],
+    "correctAnswer": "A",
+    "maxPoints": 1
+  },
+  {
+    "id": "E-01",
+    "section": "E",
+    "format": "Likert",
+    "stem": "I notice when my mood shifts during the day and can identify what triggered it.",
+    "subconstruct": "Emotional Self-Awareness",
+    "scoringKey": "Best response: High=stronger. 1-5 as marked",
+    "tests": "Interoception — foundation of EI",
+    "referenceBase": "MSCEIT Br.1; Goleman ECI",
+    "lowerScoreSignal": "Low 1-2 = emotional hijack risk",
+    "responseType": "likert5",
+    "maxPoints": 5
+  },
+  {
+    "id": "E-02",
+    "section": "E",
+    "format": "Scenario MCQ",
+    "stem": "On a call, a key stakeholder goes quiet/monosyllabic right after you present a higher price. Best read?",
+    "subconstruct": "Emotional Perception-Others",
+    "scoringKey": "Best response: C. C=3,B=1,A/D=0",
+    "tests": "Reading subtext from behavioral cues post-trigger",
+    "referenceBase": "MSCEIT Br.1; Ekman micro-expressions",
+    "lowerScoreSignal": "A/D ignore timing correlation",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bad internet",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Processing carefully",
+        "points": 1
+      },
+      {
+        "letter": "C",
+        "text": "Uncomfortable, reluctant to push back directly",
+        "points": 3
+      },
+      {
+        "letter": "D",
+        "text": "Got interrupted",
+        "points": 0
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "E-03",
+    "section": "E",
+    "format": "Likert",
+    "stem": "When I receive unexpected criticism in front of others, I stay composed and respond constructively.",
+    "subconstruct": "Emotional Self-Regulation",
+    "scoringKey": "Best response: High=stronger. 1-5; validity pair w/E-17",
+    "tests": "Self-management under social exposure",
+    "referenceBase": "Goleman Self-Management",
+    "lowerScoreSignal": "Low = derailer risk under pressure",
+    "responseType": "likert5",
+    "maxPoints": 5
+  },
+  {
+    "id": "E-04",
+    "section": "E",
+    "format": "Scenario MCQ",
+    "stem": "Mid-presentation you spot a critical error in your own slide. Immediate response?",
+    "subconstruct": "Emotional Self-Management",
+    "scoringKey": "Best response: A. A=3,B/D=1,C=0",
+    "tests": "Self-mgmt under high-visibility pressure",
+    "referenceBase": "Goleman Self-Mgmt; Hogan Adjustment",
+    "lowerScoreSignal": "C=blame-shift reveals low EI",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Acknowledge calmly, correct what's possible, stay transparent",
+        "points": 3
+      },
+      {
+        "letter": "B",
+        "text": "Get flustered, push through",
+        "points": 1
+      },
+      {
+        "letter": "C",
+        "text": "Blame whoever prepared it",
+        "points": 0
+      },
+      {
+        "letter": "D",
+        "text": "Skip past without acknowledging",
+        "points": 1
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "E-05",
+    "section": "E",
+    "format": "Likert",
+    "stem": "I rarely let personal stress affect my tone toward colleagues.",
+    "subconstruct": "Emotional Containment",
+    "scoringKey": "Best response: High=stronger. 1-5 as marked",
+    "tests": "Compartmentalizing for professional effectiveness",
+    "referenceBase": "Bar-On EQ-i Stress Tolerance",
+    "lowerScoreSignal": "Low pattern w/E-03 = reactivity risk",
+    "responseType": "likert5",
+    "maxPoints": 5
+  },
+  {
+    "id": "E-06",
+    "section": "E",
+    "format": "Scenario MCQ",
+    "stem": "A usually-strong colleague missed 3 deadlines, no explanation. First move before any formal step?",
+    "subconstruct": "Cognitive Empathy",
+    "scoringKey": "Best response: B. B=3,C=1,A/D=0",
+    "tests": "Empathy before judgment on behavioral change",
+    "referenceBase": "Hogan Interpersonal Sensitivity; Goleman Empathy",
+    "lowerScoreSignal": "A=premature; D=breach of trust",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Formal written warning",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Private, non-judgmental conversation to understand what's happening",
+        "points": 3
+      },
+      {
+        "letter": "C",
+        "text": "Redistribute work quietly, monitor",
+        "points": 1
+      },
+      {
+        "letter": "D",
+        "text": "Ask other teammates if they noticed anything",
+        "points": 0
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "E-07",
+    "section": "E",
+    "format": "Scenario MCQ",
+    "stem": "A colleague says, visibly upset, 'I can't do anything right.' Most EI response?",
+    "subconstruct": "Affective Empathy-Response",
+    "scoringKey": "Best response: B. B=3,A/C=1,D=0",
+    "tests": "Matching emotional energy before problem-solving",
+    "referenceBase": "MSCEIT Br.2; Rogers Positive Regard",
+    "lowerScoreSignal": "D dismisses; A/C skip acknowledgment",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "'You'll be fine tomorrow'",
+        "points": 1
+      },
+      {
+        "letter": "B",
+        "text": "'That sounds hard. What happened? I'm listening.'",
+        "points": 3
+      },
+      {
+        "letter": "C",
+        "text": "'Let's fix what went wrong'",
+        "points": 1
+      },
+      {
+        "letter": "D",
+        "text": "'You need more resilience'",
+        "points": 0
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "E-08",
+    "section": "E",
+    "format": "Likert",
+    "stem": "I can usually sense how someone feels even when unstated.",
+    "subconstruct": "Empathic Accuracy",
+    "scoringKey": "Best response: High=stronger. 1-5 as marked",
+    "tests": "Inferring emotion from non-verbal/context",
+    "referenceBase": "Ickes Empathic Accuracy; MSCEIT Br.1",
+    "lowerScoreSignal": "Low w/E-02,E-19 = perception gap",
+    "responseType": "likert5",
+    "maxPoints": 5
+  },
+  {
+    "id": "E-09",
+    "section": "E",
+    "format": "Scenario MCQ",
+    "stem": "After a restructuring announcement, colleagues become withdrawn/less collaborative. Accurate read?",
+    "subconstruct": "Understanding Complex States",
+    "scoringKey": "Best response: B. B=3,C=1,A/D=0",
+    "tests": "Understanding group emotional response to change",
+    "referenceBase": "MSCEIT Br.3; Kübler-Ross Change Curve",
+    "lowerScoreSignal": "A=character attribution error; D=overreach",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Lacking commitment",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Anxiety/uncertainty about personal impact",
+        "points": 3
+      },
+      {
+        "letter": "C",
+        "text": "Need clearer targets",
+        "points": 1
+      },
+      {
+        "letter": "D",
+        "text": "Lost confidence in leadership broadly",
+        "points": 0
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "E-10",
+    "section": "E",
+    "format": "Scenario MCQ",
+    "stem": "You need a skeptical colleague on board with your idea; they haven't voiced concerns openly. Best approach?",
+    "subconstruct": "Social Influence via EI",
+    "scoringKey": "Best response: C. C=3,A=1,B/D=0",
+    "tests": "Diagnosing resistance before persuading",
+    "referenceBase": "Goleman Influence; Cialdini",
+    "lowerScoreSignal": "B coercive; D manipulative",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Present data/logic to prove the case",
+        "points": 1
+      },
+      {
+        "letter": "B",
+        "text": "Have authority instruct them",
+        "points": 0
+      },
+      {
+        "letter": "C",
+        "text": "Understand their reservations first, then address with evidence + acknowledgment",
+        "points": 3
+      },
+      {
+        "letter": "D",
+        "text": "Build a coalition for social pressure",
+        "points": 0
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "E-11",
+    "section": "E",
+    "format": "Likert",
+    "stem": "I sustain motivation more easily when work connects to a larger purpose.",
+    "subconstruct": "Intrinsic Motivation",
+    "scoringKey": "Best response: High=stronger. 1-5 as marked",
+    "tests": "Intrinsic vs extrinsic drive",
+    "referenceBase": "Goleman Motivation; Deci&Ryan SDT",
+    "lowerScoreSignal": "Low = reward-dependent, attrition risk",
+    "responseType": "likert5",
+    "maxPoints": 5
+  },
+  {
+    "id": "E-12",
+    "section": "E",
+    "format": "Likert",
+    "stem": "I know which situations or people tend to trigger strong emotional reactions in me.",
+    "subconstruct": "Trigger Awareness",
+    "scoringKey": "Best response: High=stronger. 1-5; validity pair w/E-04",
+    "tests": "Meta-awareness of emotional hot buttons",
+    "referenceBase": "Hogan HDS Derailers",
+    "lowerScoreSignal": "Low+low E-03/05 = high derailer risk",
+    "responseType": "likert5",
+    "maxPoints": 5
+  },
+  {
+    "id": "E-13",
+    "section": "E",
+    "format": "Scenario MCQ",
+    "stem": "Two colleagues with a history of friction must collaborate on a key task. First action?",
+    "subconstruct": "Relationship Management",
+    "scoringKey": "Best response: C. C=3,A/B=1,D=0",
+    "tests": "Proactive relationship management",
+    "referenceBase": "MSCEIT Br.4; Goleman Conflict Mgmt",
+    "lowerScoreSignal": "D=fear-based; B=avoidance",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Tell them to set differences aside",
+        "points": 1
+      },
+      {
+        "letter": "B",
+        "text": "Minimize their interaction",
+        "points": 1
+      },
+      {
+        "letter": "C",
+        "text": "Individual conversations first, then a structured joint alignment session",
+        "points": 3
+      },
+      {
+        "letter": "D",
+        "text": "Warn that conflict affects reviews",
+        "points": 0
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "E-14",
+    "section": "E",
+    "format": "Likert",
+    "stem": "Before judging underperformance, I try to understand personal/situational context first.",
+    "subconstruct": "Compassionate Accountability",
+    "scoringKey": "Best response: High=stronger. 1-5 as marked",
+    "tests": "Empathy in performance contexts",
+    "referenceBase": "Goleman Empathy; Brown 'Dare to Lead'",
+    "lowerScoreSignal": "Low = command-control style risk",
+    "responseType": "likert5",
+    "maxPoints": 5
+  },
+  {
+    "id": "E-15",
+    "section": "E",
+    "format": "Scenario MCQ",
+    "stem": "Mid-project, a decision you championed is clearly causing problems. Your honest first reaction is most likely?",
+    "subconstruct": "Self-Awareness Under Pressure",
+    "scoringKey": "Best response: C. C=3,B=1,A/D=0",
+    "tests": "Honest self-awareness vs ego-protection",
+    "referenceBase": "Argyris Double-Loop; Dweck Growth Mindset",
+    "lowerScoreSignal": "A/D=ego-protective patterns",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Frustration at others for not flagging sooner",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Anxiety/defensiveness about your own judgment",
+        "points": 1
+      },
+      {
+        "letter": "C",
+        "text": "Curiosity to understand and fix it",
+        "points": 3
+      },
+      {
+        "letter": "D",
+        "text": "Impulse to minimize before others notice",
+        "points": 0
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "E-16",
+    "section": "E",
+    "format": "Likert",
+    "stem": "In meetings I track the group's emotional energy and adjust my approach accordingly.",
+    "subconstruct": "Group Emotional Awareness",
+    "scoringKey": "Best response: High=stronger. 1-5 as marked",
+    "tests": "Reading collective emotional climate",
+    "referenceBase": "Goleman Org. Awareness; Edmondson Psych Safety",
+    "lowerScoreSignal": "Low = insensitive to group climate",
+    "responseType": "likert5",
+    "maxPoints": 5
+  },
+  {
+    "id": "E-17",
+    "section": "E",
+    "format": "Scenario MCQ",
+    "stem": "Someone raises their voice at you in a tense meeting. Immediate response?",
+    "subconstruct": "Emotional De-escalation",
+    "scoringKey": "Best response: C. C=3,B/D=1,A=0",
+    "tests": "De-escalation under provocation",
+    "referenceBase": "Epitude 'Avoiding Emotional Hijack'; Goleman",
+    "lowerScoreSignal": "A=hijack; D=premature escalation",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Match their energy",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Walk away without responding",
+        "points": 1
+      },
+      {
+        "letter": "C",
+        "text": "'I see you're frustrated — let's pause and discuss privately'",
+        "points": 3
+      },
+      {
+        "letter": "D",
+        "text": "Escalate to HR immediately",
+        "points": 1
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "E-18",
+    "section": "E",
+    "format": "Likert",
+    "stem": "After a professional setback I return to a constructive state within reasonable time.",
+    "subconstruct": "Emotional Resilience/Recovery",
+    "scoringKey": "Best response: High=stronger. 1-5 as marked",
+    "tests": "Bounce-back capacity",
+    "referenceBase": "Bar-On Stress Tolerance; Seligman Learned Optimism",
+    "lowerScoreSignal": "Low = burnout risk under pressure",
+    "responseType": "likert5",
+    "maxPoints": 5
+  },
+  {
+    "id": "E-19",
+    "section": "E",
+    "format": "Scenario MCQ",
+    "stem": "During feedback you're giving, the other person crosses arms, leans back, gives short 'yes' answers. Accurate read?",
+    "subconstruct": "Non-Verbal Reading",
+    "scoringKey": "Best response: C. C=3,D=1,A/B=0",
+    "tests": "Non-verbal cue cluster reading",
+    "referenceBase": "Ekman FACS; Mehrabian; MSCEIT Br.1",
+    "lowerScoreSignal": "B=complete misread",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Room is cold",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Fully in agreement",
+        "points": 0
+      },
+      {
+        "letter": "C",
+        "text": "Defensive — feeling criticized/unheard",
+        "points": 3
+      },
+      {
+        "letter": "D",
+        "text": "Distracted, needs to leave",
+        "points": 1
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "E-20",
+    "section": "E",
+    "format": "Likert",
+    "stem": "I reflect on WHY I feel something, not just that I feel it.",
+    "subconstruct": "Emotional Metacognition",
+    "scoringKey": "Best response: High=stronger. 1-5 as marked",
+    "tests": "Deepest level of self-awareness",
+    "referenceBase": "SHL Situational Judgment methodology, Schmidt & Hunter (1998) meta-analysis, Hogan HPI/HDS",
+    "lowerScoreSignal": "Low = awareness without understanding",
+    "responseType": "likert5",
+    "maxPoints": 5
+  },
+  {
+    "id": "A-01",
+    "section": "A",
+    "format": "SJT",
+    "stem": "Your team/group has worked at high intensity for 8 weeks. An urgent new task lands needing delivery in 3 days; everyone looks fatigued. You would MOST likely:",
+    "subconstruct": "People-Centred Action Under Pressure",
+    "scoringKey": "Best response: B. B=3,D=2,A/C=1",
+    "tests": "Balancing delivery with sustainability under pressure",
+    "referenceBase": "SHL OPQ32 Empathy; McKinsey Leadership Eff.",
+    "lowerScoreSignal": "A=ignores human cost; C=unsustainable self-sacrifice",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Push the task through, stress urgency",
+        "points": 1
+      },
+      {
+        "letter": "B",
+        "text": "Check capacity honestly, distribute thoughtfully, communicate timelines transparently upward",
+        "points": 3
+      },
+      {
+        "letter": "C",
+        "text": "Absorb most of the load yourself",
+        "points": 1
+      },
+      {
+        "letter": "D",
+        "text": "Push back on scope/deadline with whoever assigned it",
+        "points": 2
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "A-02",
+    "section": "A",
+    "format": "SJT",
+    "stem": "Two colleagues disagree on technical approach; both have valid points and it's stalling the work. You would MOST likely:",
+    "subconstruct": "Conflict Facilitation",
+    "scoringKey": "Best response: B. B=3,A=2,D=1,C=0",
+    "tests": "Collaborative resolution vs imposed authority",
+    "referenceBase": "Thomas-Kilmann; Goleman Collaboration",
+    "lowerScoreSignal": "C=abdication; D=arbitrary",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Decide for them based on your own judgment",
+        "points": 2
+      },
+      {
+        "letter": "B",
+        "text": "Facilitate a structured session — both present, then guide toward consensus/hybrid",
+        "points": 3
+      },
+      {
+        "letter": "C",
+        "text": "Escalate for someone else to arbitrate",
+        "points": 0
+      },
+      {
+        "letter": "D",
+        "text": "Side with whichever option seems lower-risk",
+        "points": 1
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "A-03",
+    "section": "A",
+    "format": "SJT",
+    "stem": "A stakeholder has been critical of your work in other forums but never raised it with you directly. You would MOST likely:",
+    "subconstruct": "Proactive Stakeholder Engagement",
+    "scoringKey": "Best response: C. C=3,B/D=1,A=0",
+    "tests": "Proactive direct engagement over avoidance/escalation",
+    "referenceBase": "Hogan Interpersonal Sensitivity",
+    "lowerScoreSignal": "A=political escalation first; D=passive",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Address it through their manager",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Send a detailed progress email inviting feedback",
+        "points": 1
+      },
+      {
+        "letter": "C",
+        "text": "Request a 1:1 to understand concerns directly",
+        "points": 3
+      },
+      {
+        "letter": "D",
+        "text": "Keep executing and let results speak",
+        "points": 1
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "A-04",
+    "section": "A",
+    "format": "SJT",
+    "stem": "30 minutes before an important presentation, you find a significant error in your numbers. You would MOST likely:",
+    "subconstruct": "Integrity Under Pressure",
+    "scoringKey": "Best response: B. B=3,C=2,D=1,A=0",
+    "tests": "Integrity + real-time crisis handling",
+    "referenceBase": "Hogan Prudence; Professional Ethics Standards",
+    "lowerScoreSignal": "A=deception by omission",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Present as planned, fix later",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Quickly brief, correct what's possible, disclose the discrepancy transparently",
+        "points": 3
+      },
+      {
+        "letter": "C",
+        "text": "Delay with a plausible excuse",
+        "points": 2
+      },
+      {
+        "letter": "D",
+        "text": "Present only unaffected sections",
+        "points": 1
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "A-05",
+    "section": "A",
+    "format": "SJT",
+    "stem": "In a diverse group, members from one cultural background consistently stay silent while others dominate discussion. You would MOST likely:",
+    "subconstruct": "Cross-Cultural Inclusion",
+    "scoringKey": "Best response: B. B=3,D=2,A=1,C=0",
+    "tests": "Diagnosing cultural vs contextual cause before acting",
+    "referenceBase": "Hofstede; Erin Meyer Culture Map",
+    "lowerScoreSignal": "C=abdicates inclusion duty",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Call on quieter members directly in the moment",
+        "points": 1
+      },
+      {
+        "letter": "B",
+        "text": "Talk to them privately first to see if the format itself is uncomfortable, then adapt",
+        "points": 3
+      },
+      {
+        "letter": "C",
+        "text": "Accept differing styles, don't intervene",
+        "points": 0
+      },
+      {
+        "letter": "D",
+        "text": "Use a structured round-robin format",
+        "points": 2
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "A-06",
+    "section": "A",
+    "format": "SJT",
+    "stem": "You notice a peer has been quietly, consistently inflating expense claims by small amounts. You would MOST likely:",
+    "subconstruct": "Ethical Judgment",
+    "scoringKey": "Best response: B. B=3,A=2,D=1,C=0",
+    "tests": "Direct ethical confrontation preserving dignity",
+    "referenceBase": "Hogan Reliability; Kohlberg Stage 5",
+    "lowerScoreSignal": "C=integrity failure",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Report immediately to HR/manager",
+        "points": 2
+      },
+      {
+        "letter": "B",
+        "text": "Speak to them directly, make clear you noticed, give them a chance to self-correct",
+        "points": 3
+      },
+      {
+        "letter": "C",
+        "text": "Ignore it — amounts too small",
+        "points": 0
+      },
+      {
+        "letter": "D",
+        "text": "Raise it anonymously via ethics hotline",
+        "points": 1
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "A-07",
+    "section": "A",
+    "format": "SJT",
+    "stem": "A usually-strong colleague has underperformed for weeks; others are noticing, morale is dipping. You would MOST likely:",
+    "subconstruct": "Performance with Empathy",
+    "scoringKey": "Best response: B. B=3,A=2,C=1,D=0",
+    "tests": "Understanding before judgment",
+    "referenceBase": "Blanchard Situational Leadership; Goleman Empathy",
+    "lowerScoreSignal": "D=breach of dignity",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Start a formal improvement process",
+        "points": 2
+      },
+      {
+        "letter": "B",
+        "text": "Private empathetic conversation to find root cause first, then jointly set expectations",
+        "points": 3
+      },
+      {
+        "letter": "C",
+        "text": "Quietly redistribute their work, monitor",
+        "points": 1
+      },
+      {
+        "letter": "D",
+        "text": "Address it in a team setting for transparency",
+        "points": 0
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "A-08",
+    "section": "A",
+    "format": "SJT",
+    "stem": "You must make a significant call with only 60% of the data, deadline tomorrow. You would MOST likely:",
+    "subconstruct": "Decisions Under Ambiguity",
+    "scoringKey": "Best response: B. B=3,A/D=1,C=0",
+    "tests": "Acting decisively under uncertainty with risk control",
+    "referenceBase": "Klein Naturalistic Decision-Making",
+    "lowerScoreSignal": "C=accountability avoidance",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Request extension — insist on full data",
+        "points": 1
+      },
+      {
+        "letter": "B",
+        "text": "Decide with available info, document assumptions explicitly, set a review checkpoint",
+        "points": 3
+      },
+      {
+        "letter": "C",
+        "text": "Push the decision to someone more senior",
+        "points": 0
+      },
+      {
+        "letter": "D",
+        "text": "Go with gut instinct, no documentation",
+        "points": 1
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "A-09",
+    "section": "A",
+    "format": "SJT",
+    "stem": "You must tell your group that 6 months of hard work on a project has been cancelled. You would MOST likely:",
+    "subconstruct": "Communicating Difficult News",
+    "scoringKey": "Best response: B. B=3,C=2,A=1,D=0",
+    "tests": "Empathic, transparent delivery of loss",
+    "referenceBase": "Kübler-Ross Change Curve",
+    "lowerScoreSignal": "D=leadership vacuum at a trust moment",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Send a clear, thankful email",
+        "points": 1
+      },
+      {
+        "letter": "B",
+        "text": "Meet in person/group, explain honestly, acknowledge their investment, allow questions",
+        "points": 3
+      },
+      {
+        "letter": "C",
+        "text": "Brief key individuals first to manage reactions",
+        "points": 2
+      },
+      {
+        "letter": "D",
+        "text": "Wait for an official announcement before saying anything yourself",
+        "points": 0
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "A-10",
+    "section": "A",
+    "format": "SJT",
+    "stem": "You're at full capacity with 3 priorities already. A new urgent request arrives from someone senior. You would MOST likely:",
+    "subconstruct": "Negotiating Priorities",
+    "scoringKey": "Best response: C. C=3,A/B=1,D=0",
+    "tests": "Transparent trade-off negotiation vs silent overload",
+    "referenceBase": "McKinsey Resource Allocation",
+    "lowerScoreSignal": "D=poor fit risk; A=hidden overload",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Accept and manage internally",
+        "points": 1
+      },
+      {
+        "letter": "B",
+        "text": "Decline, cite capacity",
+        "points": 1
+      },
+      {
+        "letter": "C",
+        "text": "Discuss the full priority picture transparently and jointly decide what flexes",
+        "points": 3
+      },
+      {
+        "letter": "D",
+        "text": "Hand it to whoever has least on their plate, regardless of fit",
+        "points": 0
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "A-11",
+    "section": "A",
+    "format": "SJT",
+    "stem": "A talented but dismissive colleague regularly shuts down junior team members' input, hurting morale. You would MOST likely:",
+    "subconstruct": "Constructive Feedback",
+    "scoringKey": "Best response: C. C=3,A/B=1,D=0",
+    "tests": "Specific, timely, private behavioral feedback (SBI model)",
+    "referenceBase": "Center for Creative Leadership SBI",
+    "lowerScoreSignal": "D=public humiliation breaks trust",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Raise it at their next scheduled review",
+        "points": 1
+      },
+      {
+        "letter": "B",
+        "text": "Email documenting the behavior",
+        "points": 1
+      },
+      {
+        "letter": "C",
+        "text": "Direct private conversation soon after an incident, with specific examples and impact",
+        "points": 3
+      },
+      {
+        "letter": "D",
+        "text": "Challenge them publicly in the next meeting",
+        "points": 0
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "A-12",
+    "section": "A",
+    "format": "SJT",
+    "stem": "You notice a peer regularly taking credit for shared work in front of others. You would MOST likely:",
+    "subconstruct": "Navigating Politics",
+    "scoringKey": "Best response: C. C=3,D=2,A=1,B=0",
+    "tests": "Addressing root cause through direct, calm conversation",
+    "referenceBase": "Hogan Political Awareness; Ury Getting to Yes",
+    "lowerScoreSignal": "B=creates conflict publicly",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Email senior stakeholders documenting your contribution",
+        "points": 1
+      },
+      {
+        "letter": "B",
+        "text": "Confront them publicly next time it happens",
+        "points": 0
+      },
+      {
+        "letter": "C",
+        "text": "Private direct conversation; agree on future attribution",
+        "points": 3
+      },
+      {
+        "letter": "D",
+        "text": "Let it go, just ensure future work is visibly attributed",
+        "points": 2
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "A-13",
+    "section": "A",
+    "format": "SJT",
+    "stem": "You're involved in driving a change initiative; half the group resists, citing workload/relevance. You would MOST likely:",
+    "subconstruct": "Participatory Change",
+    "scoringKey": "Best response: C. C=3,D=2,A=1,B=0",
+    "tests": "Co-creating change rather than imposing it",
+    "referenceBase": "Kotter 8-Step; Prosci ADKAR",
+    "lowerScoreSignal": "B=cedes momentum indefinitely",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Push ahead with firm deadlines",
+        "points": 1
+      },
+      {
+        "letter": "B",
+        "text": "Pause until resistance fades",
+        "points": 0
+      },
+      {
+        "letter": "C",
+        "text": "Hold listening sessions, adapt plan where feasible, re-communicate rationale",
+        "points": 3
+      },
+      {
+        "letter": "D",
+        "text": "Identify informal champions to shift sentiment",
+        "points": 2
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "A-14",
+    "section": "A",
+    "format": "SJT",
+    "stem": "A peer/junior colleague asks for career advice — technically excellent but interpersonally difficult, which is limiting their progress. You would MOST likely:",
+    "subconstruct": "Honest Mentorship",
+    "scoringKey": "Best response: B. B=3,D=2,C=1,A=0",
+    "tests": "Courageous, honest, growth-oriented mentorship",
+    "referenceBase": "Kim Scott Radical Candor",
+    "lowerScoreSignal": "A=colludes with the limitation",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Focus on technical strengths, suggest roles where people-skills matter less",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Honestly name both strengths and the specific limiting behaviors, with examples",
+        "points": 3
+      },
+      {
+        "letter": "C",
+        "text": "Avoid the hard feedback, suggest generic resources",
+        "points": 1
+      },
+      {
+        "letter": "D",
+        "text": "Suggest they get external coaching via HR",
+        "points": 2
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "A-15",
+    "section": "A",
+    "format": "SJT",
+    "stem": "Colleagues show signs of burnout during a high-pressure project with a fixed deadline. You would MOST likely:",
+    "subconstruct": "Care Under Delivery Pressure",
+    "scoringKey": "Best response: A. A=3,C=2,B/D=1",
+    "tests": "Caring for sustainability within real constraints",
+    "referenceBase": "Maslach Burnout Inventory",
+    "lowerScoreSignal": "B=bypasses the emotional reality",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Check in individually, make whatever small adjustments are possible within constraints",
+        "points": 3
+      },
+      {
+        "letter": "B",
+        "text": "Remind them it's temporary and worth it",
+        "points": 1
+      },
+      {
+        "letter": "C",
+        "text": "Raise it with whoever can authorize more resources/scope reduction",
+        "points": 2
+      },
+      {
+        "letter": "D",
+        "text": "Quietly lower quality bar to ease load",
+        "points": 1
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "A-16",
+    "section": "A",
+    "format": "SJT",
+    "stem": "A client/stakeholder presents a problem that fits no framework you know. You would MOST likely:",
+    "subconstruct": "Situational Problem-Solving",
+    "scoringKey": "Best response: C. C=3,A=2,D=1,B=0",
+    "tests": "Diagnosis before solution, resisting forced templates",
+    "referenceBase": "McKinsey Problem-Solving; IDEO Design Thinking",
+    "lowerScoreSignal": "B=confident incompetence",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Be honest that you need research time",
+        "points": 2
+      },
+      {
+        "letter": "B",
+        "text": "Apply your closest known framework confidently",
+        "points": 0
+      },
+      {
+        "letter": "C",
+        "text": "Ask deep clarifying questions, involve them in diagnosis, build a tailored approach",
+        "points": 3
+      },
+      {
+        "letter": "D",
+        "text": "Bring in someone more experienced before responding",
+        "points": 1
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "A-17",
+    "section": "A",
+    "format": "SJT",
+    "stem": "Colleagues want to promise a feature/outcome in a proposal that you know is unrealistic in the given time. You would MOST likely:",
+    "subconstruct": "Commercial/Practical Integrity",
+    "scoringKey": "Best response: C. C=3,D=2,B=1,A=0",
+    "tests": "Protecting long-term trust over short-term wins",
+    "referenceBase": "Hogan Reliability; Professional Ethics",
+    "lowerScoreSignal": "A=sets up a future trust breach",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Go along — figure it out later",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Refuse outright, even if it risks losing the opportunity",
+        "points": 1
+      },
+      {
+        "letter": "C",
+        "text": "Have an honest internal conversation on what's deliverable, negotiate realistic scope",
+        "points": 3
+      },
+      {
+        "letter": "D",
+        "text": "Include it with a vague caveat",
+        "points": 2
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "A-18",
+    "section": "A",
+    "format": "SJT",
+    "stem": "You believe a decision being finalized by someone senior to you is strategically flawed. You would MOST likely:",
+    "subconstruct": "Constructive Dissent",
+    "scoringKey": "Best response: B. B=3,C/D=1,A=0",
+    "tests": "Speaking up through appropriate channels",
+    "referenceBase": "Edmondson Fearless Organization",
+    "lowerScoreSignal": "C=bypasses due process, damages relationships",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Implement it as directed without comment",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Raise concerns privately, with evidence, before it's finalized",
+        "points": 3
+      },
+      {
+        "letter": "C",
+        "text": "Voice disagreement publicly to build pressure",
+        "points": 1
+      },
+      {
+        "letter": "D",
+        "text": "Go with whatever your peers think",
+        "points": 1
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "A-19",
+    "section": "A",
+    "format": "SJT",
+    "stem": "A practice standard in your context is seen as disrespectful in a new market you're entering, but instructions say proceed as usual. You would MOST likely:",
+    "subconstruct": "Cultural Intelligence",
+    "scoringKey": "Best response: C. C=3,A/B=1,D=0",
+    "tests": "Advocating for adaptation through proper channels",
+    "referenceBase": "Hofstede; Erin Meyer Culture Map",
+    "lowerScoreSignal": "D=culturally rigid",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Follow instructions for consistency",
+        "points": 1
+      },
+      {
+        "letter": "B",
+        "text": "Quietly adapt without telling anyone",
+        "points": 1
+      },
+      {
+        "letter": "C",
+        "text": "Raise the conflict, explain risks, advocate for adapting",
+        "points": 3
+      },
+      {
+        "letter": "D",
+        "text": "Ask the other side to adjust to your standard",
+        "points": 0
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "A-20",
+    "section": "A",
+    "format": "SJT",
+    "stem": "You have a strong view on a decision you're empowered to make, but others have relevant direct experience. You would MOST likely:",
+    "subconstruct": "Authentic Participation",
+    "scoringKey": "Best response: C. C=3,A=2,D=1,B=0",
+    "tests": "Authentic vs performative consultation",
+    "referenceBase": "Senge's Fifth Discipline, Korn Ferry Learning Agility, Argyris Double-Loop Learning",
+    "lowerScoreSignal": "B=most damaging — fake consultation erodes trust",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Decide and explain your reasoning clearly",
+        "points": 2
+      },
+      {
+        "letter": "B",
+        "text": "Ask for input while you've already privately decided",
+        "points": 0
+      },
+      {
+        "letter": "C",
+        "text": "Genuinely consult, stay open to changing your view, then decide",
+        "points": 3
+      },
+      {
+        "letter": "D",
+        "text": "Put it to a vote and commit to the majority",
+        "points": 1
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "R-01",
+    "section": "R",
+    "format": "Likert",
+    "stem": "I regularly connect my day-to-day decisions to a longer-term goal or direction.",
+    "subconstruct": "Strategic Alignment",
+    "scoringKey": "Best response: High=stronger. 1-5 as marked",
+    "tests": "Translating strategy into daily behavior",
+    "referenceBase": "CEB Strategic Thinking; Kaplan&Norton",
+    "lowerScoreSignal": "Low = operational-only orientation",
+    "responseType": "likert5",
+    "maxPoints": 5
+  },
+  {
+    "id": "R-02",
+    "section": "R",
+    "format": "MCQ",
+    "stem": "Individual bonuses raise output 12% but collaboration drops, project failures rise. This illustrates:",
+    "subconstruct": "Systems Thinking",
+    "scoringKey": "Best response: B. 1pt for B",
+    "tests": "Unintended consequences in complex systems",
+    "referenceBase": "Senge Fifth Discipline; Goodhart's Law",
+    "lowerScoreSignal": "A/C/D miss the structural incentive flaw",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Poor communication of the scheme",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "A local optimization causing systemic degradation",
+        "points": 1
+      },
+      {
+        "letter": "C",
+        "text": "Money doesn't motivate teamwork",
+        "points": 0
+      },
+      {
+        "letter": "D",
+        "text": "Need better PM software",
+        "points": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "maxPoints": 1
+  },
+  {
+    "id": "R-03",
+    "section": "R",
+    "format": "MCQ",
+    "stem": "3 options, limited resources: A(quick wins) B(builds capability, 2yr) C(mitigates a risk). Best order?",
+    "subconstruct": "Strategic Sequencing",
+    "scoringKey": "Best response: B. 1pt for B",
+    "tests": "Long-term sequencing logic",
+    "referenceBase": "McKinsey 3 Horizons; Collins Flywheel",
+    "lowerScoreSignal": "A=political capital over substance",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "A,B,C",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "B,C,A — build capability, manage risk, then pursue visibility",
+        "points": 1
+      },
+      {
+        "letter": "C",
+        "text": "A,C,B",
+        "points": 0
+      },
+      {
+        "letter": "D",
+        "text": "C,A,B",
+        "points": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "maxPoints": 1
+  },
+  {
+    "id": "R-04",
+    "section": "R",
+    "format": "MCQ",
+    "stem": "Eliminating all junior roles via automation. Biggest 2nd-order consequence?",
+    "subconstruct": "Second-Order Thinking",
+    "scoringKey": "Best response: B. 1pt for B",
+    "tests": "Seeing beyond immediate, obvious outcomes",
+    "referenceBase": "Howard Marks 2nd-Level Thinking",
+    "lowerScoreSignal": "A/C/D=first-order effects only",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Immediate cost savings",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Loss of future senior-talent pipeline that grew from junior roles",
+        "points": 1
+      },
+      {
+        "letter": "C",
+        "text": "Immediate productivity boost",
+        "points": 0
+      },
+      {
+        "letter": "D",
+        "text": "Higher innovation output",
+        "points": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "maxPoints": 1
+  },
+  {
+    "id": "R-05",
+    "section": "R",
+    "format": "Likert",
+    "stem": "When I meet an approach that contradicts my current view, I explore it rather than dismiss it.",
+    "subconstruct": "Intellectual Openness",
+    "scoringKey": "Best response: High=stronger. 1-5 as marked",
+    "tests": "Foundational learning agility disposition",
+    "referenceBase": "Korn Ferry Learning Agility",
+    "lowerScoreSignal": "Low = fixed mindset risk",
+    "responseType": "likert5",
+    "maxPoints": 5
+  },
+  {
+    "id": "R-06",
+    "section": "R",
+    "format": "MCQ",
+    "stem": "Declining results — Sales blames marketing, Marketing blames product, Ops blames delivery. Best first step?",
+    "subconstruct": "Cross-Functional Diagnosis",
+    "scoringKey": "Best response: B. 1pt for B",
+    "tests": "Systemic diagnosis before silo action",
+    "referenceBase": "Senge Systems Archetypes; MECE",
+    "lowerScoreSignal": "A=fragmented; D=arbitrary",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Separate investigations, act independently",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Cross-functional session mapping interactions before root-causing",
+        "points": 1
+      },
+      {
+        "letter": "C",
+        "text": "Hire external consultant",
+        "points": 0
+      },
+      {
+        "letter": "D",
+        "text": "Focus on most measurable area first",
+        "points": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "maxPoints": 1
+  },
+  {
+    "id": "R-07",
+    "section": "R",
+    "format": "MCQ",
+    "stem": "A major decision needed in 10 days; 3 key data points unknown. Best approach?",
+    "subconstruct": "Decisions Under Uncertainty",
+    "scoringKey": "Best response: B. 1pt for B",
+    "tests": "Scenario planning under incomplete info",
+    "referenceBase": "McKinsey Strategy Under Uncertainty",
+    "lowerScoreSignal": "A=paralysis; D=lacks transparency",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Request delay until full data",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Present with clear assumptions, scenario ranges, staged commitment limiting exposure",
+        "points": 1
+      },
+      {
+        "letter": "C",
+        "text": "Rush research to fill gaps in 10 days",
+        "points": 0
+      },
+      {
+        "letter": "D",
+        "text": "Best-judgment call without flagging unknowns",
+        "points": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "maxPoints": 1
+  },
+  {
+    "id": "R-08",
+    "section": "R",
+    "format": "Likert",
+    "stem": "I often generate solutions others describe as unexpected or outside the standard playbook.",
+    "subconstruct": "Creative/Divergent Thinking",
+    "scoringKey": "Best response: High=stronger. 1-5 as marked",
+    "tests": "Divergent thinking disposition",
+    "referenceBase": "Torrance TTCT; WEF FoJ 2025 #2 skill",
+    "lowerScoreSignal": "Low = conventional-only solutions",
+    "responseType": "likert5",
+    "maxPoints": 5
+  },
+  {
+    "id": "R-09",
+    "section": "R",
+    "format": "MCQ",
+    "stem": "3 years of category decline; discussion stays on product tweaks and pricing. What's missing?",
+    "subconstruct": "Strategic Reframing",
+    "scoringKey": "Best response: B. 1pt for B",
+    "tests": "Questioning the model, not just optimizing it",
+    "referenceBase": "Christensen Innovator's Dilemma",
+    "lowerScoreSignal": "A/C/D optimize within a possibly-broken model",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Replace the product team",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Whether decline reflects a structural shift needing a different model, not a better version of the same",
+        "points": 1
+      },
+      {
+        "letter": "C",
+        "text": "Increase marketing spend",
+        "points": 0
+      },
+      {
+        "letter": "D",
+        "text": "Acquire a competitor",
+        "points": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "maxPoints": 1
+  },
+  {
+    "id": "R-10",
+    "section": "R",
+    "format": "MCQ",
+    "stem": "A major initiative failed to deliver. Most strategically valuable immediate step?",
+    "subconstruct": "Learning from Failure",
+    "scoringKey": "Best response: A. 1pt for A",
+    "tests": "Double-loop learning from failure",
+    "referenceBase": "Argyris; Army AAR Method",
+    "lowerScoreSignal": "D=blame culture kills psychological safety",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Thorough retrospective on decisions/assumptions, no blame",
+        "points": 1
+      },
+      {
+        "letter": "B",
+        "text": "Highlight positives to protect morale",
+        "points": 0
+      },
+      {
+        "letter": "C",
+        "text": "Move fast to a new initiative",
+        "points": 0
+      },
+      {
+        "letter": "D",
+        "text": "Identify whose execution failed most",
+        "points": 0
+      }
+    ],
+    "correctAnswer": "A",
+    "maxPoints": 1
+  },
+  {
+    "id": "R-11",
+    "section": "R",
+    "format": "Likert",
+    "stem": "I regularly think about how emerging trends might affect my area over the next 3-5 years.",
+    "subconstruct": "Strategic Foresight",
+    "scoringKey": "Best response: High=stronger. 1-5 as marked",
+    "tests": "Horizon-scanning disposition",
+    "referenceBase": "Shell Scenario Planning; WEF Risks Report",
+    "lowerScoreSignal": "Low = reactive orientation",
+    "responseType": "likert5",
+    "maxPoints": 5
+  },
+  {
+    "id": "R-12",
+    "section": "R",
+    "format": "MCQ",
+    "stem": "Idea boxes + monthly award launched; 6 months later innovation output unchanged. Likely reason?",
+    "subconstruct": "Systemic Innovation Conditions",
+    "scoringKey": "Best response: C. 1pt for C",
+    "tests": "Structural vs symptomatic intervention",
+    "referenceBase": "Edmondson Psych Safety; Senge",
+    "lowerScoreSignal": "A=attribution error; B=reduces to incentive size",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Employees aren't creative",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Award amount too small",
+        "points": 0
+      },
+      {
+        "letter": "C",
+        "text": "Surface fixes miss deeper conditions — psych safety, experimentation tolerance, failure culture",
+        "points": 1
+      },
+      {
+        "letter": "D",
+        "text": "Need external creative hires",
+        "points": 0
+      }
+    ],
+    "correctAnswer": "C",
+    "maxPoints": 1
+  },
+  {
+    "id": "R-13",
+    "section": "R",
+    "format": "Likert",
+    "stem": "When solving a problem I naturally consider how it affects other parts of the system beyond my immediate area.",
+    "subconstruct": "Systems Perspective",
+    "scoringKey": "Best response: High=stronger. 1-5 as marked",
+    "tests": "Wholes vs parts orientation",
+    "referenceBase": "Senge Systems Thinking; Meadows",
+    "lowerScoreSignal": "Low = local optimization tendency",
+    "responseType": "likert5",
+    "maxPoints": 5
+  },
+  {
+    "id": "R-14",
+    "section": "R",
+    "format": "MCQ",
+    "stem": "Budget for ONE: X(certain, modest returns) Y(uncertain, transformational) Z(reduces known risk). Most sound choice?",
+    "subconstruct": "Contextual Strategic Judgment",
+    "scoringKey": "Best response: D. 1pt for D",
+    "tests": "Strategy is contextual, not universal",
+    "referenceBase": "McKinsey Strategy Under Uncertainty",
+    "lowerScoreSignal": "A/B/C=each right sometimes, wrong as universal rule",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "X — reliability always wins",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Y — potential justifies uncertainty",
+        "points": 0
+      },
+      {
+        "letter": "C",
+        "text": "Z — risk mgmt is primary",
+        "points": 0
+      },
+      {
+        "letter": "D",
+        "text": "Depends on org's stage, position, risk appetite",
+        "points": 1
+      }
+    ],
+    "correctAnswer": "D",
+    "maxPoints": 1
+  },
+  {
+    "id": "R-15",
+    "section": "R",
+    "format": "Likert",
+    "stem": "I actively seek perspectives that challenge my view rather than confirming it.",
+    "subconstruct": "Intellectual Humility",
+    "scoringKey": "Best response: High=stronger. 1-5; pairs w/R-05",
+    "tests": "Disposition against confirmation bias",
+    "referenceBase": "Korn Ferry People Agility; Kahneman",
+    "lowerScoreSignal": "Low = high confirmation-bias risk",
+    "responseType": "likert5",
+    "maxPoints": 5
+  },
+  {
+    "id": "R-16",
+    "section": "R",
+    "format": "MCQ",
+    "stem": "Persistent long wait times; proposals focus on more staff and fewer admin steps. What's also worth examining?",
+    "subconstruct": "Creative Reframing",
+    "scoringKey": "Best response: B. 1pt for B",
+    "tests": "Questioning the problem definition itself",
+    "referenceBase": "IDEO Design Thinking; Christensen JTBD",
+    "lowerScoreSignal": "A/C/D=within-paradigm fixes",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Stricter scheduling enforcement",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Redesigning the full journey, not just the bottleneck moments",
+        "points": 1
+      },
+      {
+        "letter": "C",
+        "text": "Setting wait-time KPIs",
+        "points": 0
+      },
+      {
+        "letter": "D",
+        "text": "Outsourcing admin functions",
+        "points": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "maxPoints": 1
+  },
+  {
+    "id": "R-17",
+    "section": "R",
+    "format": "MCQ",
+    "stem": "AI is starting to automate work currently done by a large group of colleagues. Most strategically sound response?",
+    "subconstruct": "Foresight + Responsible Change",
+    "scoringKey": "Best response: C. 1pt for C",
+    "tests": "Foresight + humane execution together",
+    "referenceBase": "WEF Reskilling Revolution; McKinsey Future of Work",
+    "lowerScoreSignal": "A=resistance; B=efficiency without humanity",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Resist automation as long as possible",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Automate immediately for max efficiency",
+        "points": 0
+      },
+      {
+        "letter": "C",
+        "text": "Plan transition capturing efficiency, reskilling where feasible, transparent and dignified communication",
+        "points": 1
+      },
+      {
+        "letter": "D",
+        "text": "Commission a study, revisit in 2 years",
+        "points": 0
+      }
+    ],
+    "correctAnswer": "C",
+    "maxPoints": 1
+  },
+  {
+    "id": "R-18",
+    "section": "R",
+    "format": "Likert",
+    "stem": "When evidence shows my original approach was flawed, I'm comfortable changing direction.",
+    "subconstruct": "Cognitive Flexibility",
+    "scoringKey": "Best response: High=stronger. 1-5; pairs w/R-05,R-15",
+    "tests": "Updating position under ego pressure",
+    "referenceBase": "Korn Ferry Mental Agility; Tetlock Superforecasting",
+    "lowerScoreSignal": "Low = sunk-cost, ego-protective reasoning",
+    "responseType": "likert5",
+    "maxPoints": 5
+  },
+  {
+    "id": "R-19",
+    "section": "R",
+    "format": "MCQ",
+    "stem": "Turnover up 40% in 6 months; exit interviews cite 'poor work-life balance'; flexible hours proposed. First move?",
+    "subconstruct": "Root Cause vs Symptom",
+    "scoringKey": "Best response: B. 1pt for B",
+    "tests": "Root cause vs symptomatic fix",
+    "referenceBase": "5 Whys; Ishikawa Diagram",
+    "lowerScoreSignal": "A=treats stated symptom as root cause",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Implement flexible hours immediately",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Investigate deeper — workload, management, role design, resourcing",
+        "points": 1
+      },
+      {
+        "letter": "C",
+        "text": "Benchmark competitor policies",
+        "points": 0
+      },
+      {
+        "letter": "D",
+        "text": "Improve onboarding",
+        "points": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "maxPoints": 1
+  },
+  {
+    "id": "R-20",
+    "section": "R",
+    "format": "MCQ",
+    "stem": "The same category of error keeps recurring across different groups/projects. Most systemic response?",
+    "subconstruct": "Org Systems Intelligence",
+    "scoringKey": "Best response: C. 1pt for C",
+    "tests": "Double-loop org learning — fix the system, not just people",
+    "referenceBase": "Zohar & Marshall's SQ framework, King's SISRI-24, Kohlberg's stages of moral development",
+    "lowerScoreSignal": "A=individual blame in a systemic problem",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Punish individuals more strictly",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Build a central error-tracking system",
+        "points": 0
+      },
+      {
+        "letter": "C",
+        "text": "Examine systemic conditions — process, incentives, norms, resourcing — and redesign them",
+        "points": 1
+      },
+      {
+        "letter": "D",
+        "text": "Implement a stricter universal methodology",
+        "points": 0
+      }
+    ],
+    "correctAnswer": "C",
+    "maxPoints": 1
+  },
+  {
+    "id": "T-01",
+    "section": "T",
+    "format": "Likert",
+    "stem": "My work feels connected to something larger than personal goals or financial outcomes.",
+    "subconstruct": "Purpose Orientation",
+    "scoringKey": "Best response: High=stronger. 1-5 as marked",
+    "tests": "Degree work is animated by meaning beyond self",
+    "referenceBase": "Frankl Logotherapy; Zohar SQ Principle 3",
+    "lowerScoreSignal": "Low = transactional orientation, burnout-prone",
+    "responseType": "likert5",
+    "maxPoints": 5
+  },
+  {
+    "id": "T-02",
+    "section": "T",
+    "format": "Values Dilemma",
+    "stem": "A cost-saving option exists that would end a welfare program supporting 200 families; the business case is sound. Your most aligned input would be:",
+    "subconstruct": "Profit vs Purpose Integration",
+    "scoringKey": "Best response: C. C=3,B=2,D=1,A=0",
+    "tests": "Both/and thinking at profit-purpose intersection",
+    "referenceBase": "Zohar Spiritual Capital; Rajesh Jain 'Purity of Business'",
+    "lowerScoreSignal": "A=purely transactional; D=avoidant at a defining moment",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Approve the exit — financial responsibility comes first",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Reject outright — community impact is non-negotiable",
+        "points": 2
+      },
+      {
+        "letter": "C",
+        "text": "Push for deeper analysis: explore viability or a dignified transition plan before any exit",
+        "points": 3
+      },
+      {
+        "letter": "D",
+        "text": "Stay silent, defer to others",
+        "points": 1
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "T-03",
+    "section": "T",
+    "format": "Likert",
+    "stem": "I hold to my personal values even when it's personally costly or risky.",
+    "subconstruct": "Values-Based Integrity",
+    "scoringKey": "Best response: High=stronger. 1-5; pairs w/T-17",
+    "tests": "Integrity under pressure — real vs performative values",
+    "referenceBase": "Kohlberg Stage 5-6; Hogan Reliability",
+    "lowerScoreSignal": "Low pattern w/T-17,T-06,T-08 = values-flexibility risk",
+    "responseType": "likert5",
+    "maxPoints": 5
+  },
+  {
+    "id": "T-04",
+    "section": "T",
+    "format": "Values Dilemma",
+    "stem": "You receive public recognition for work that was equally a team effort. You would:",
+    "subconstruct": "Ego and Credit",
+    "scoringKey": "Best response: B. B=3,D=2,C=1,A=0",
+    "tests": "Ego management at visibility moments",
+    "referenceBase": "Zohar SQ Humility; Collins Level 5 Leadership",
+    "lowerScoreSignal": "A=ego-retentive",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Accept it — you contributed most visibly",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Publicly attribute credit equally to the team in the moment",
+        "points": 3
+      },
+      {
+        "letter": "C",
+        "text": "Thank the team privately afterward only",
+        "points": 1
+      },
+      {
+        "letter": "D",
+        "text": "Decline the recognition entirely",
+        "points": 2
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "T-05",
+    "section": "T",
+    "format": "Likert",
+    "stem": "I have a sense of higher purpose guiding my decisions, beyond status or financial reward.",
+    "subconstruct": "Transcendent Purpose",
+    "scoringKey": "Best response: High=stronger. 1-5 as marked",
+    "tests": "Core SQ — purpose beyond ego/material gain",
+    "referenceBase": "Zohar&Marshall SQ; King SISRI-24",
+    "lowerScoreSignal": "Low = ego/financially-driven orientation",
+    "responseType": "likert5",
+    "maxPoints": 5
+  },
+  {
+    "id": "T-06",
+    "section": "T",
+    "format": "Values Dilemma",
+    "stem": "You're asked to present data in a way you believe is materially misleading, to win a deal. You would:",
+    "subconstruct": "Moral Courage",
+    "scoringKey": "Best response: C. C=3,B=2,D=1,A=0",
+    "tests": "Moral courage through constructive channels",
+    "referenceBase": "Kohlberg Stage 5; Kidder 'Tough Choices'",
+    "lowerScoreSignal": "A=moral outsourcing",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Comply — it's not your call",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Refuse outright, report it immediately",
+        "points": 2
+      },
+      {
+        "letter": "C",
+        "text": "Push back privately, explain the issue, propose an honest alternative",
+        "points": 3
+      },
+      {
+        "letter": "D",
+        "text": "Comply but document your objection for yourself",
+        "points": 1
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "T-07",
+    "section": "T",
+    "format": "Likert",
+    "stem": "I find genuine satisfaction in helping others grow, even with no personal benefit to me.",
+    "subconstruct": "Service Orientation",
+    "scoringKey": "Best response: High=stronger. 1-5 as marked",
+    "tests": "Altruistic contribution as intrinsic reward",
+    "referenceBase": "Greenleaf Servant Leadership; Zohar Compassion",
+    "lowerScoreSignal": "Low = self-oriented style, limits others' growth",
+    "responseType": "likert5",
+    "maxPoints": 5
+  },
+  {
+    "id": "T-08",
+    "section": "T",
+    "format": "Values Dilemma",
+    "stem": "To hit a target, a legal-but-trust-eroding shortcut is available. You would:",
+    "subconstruct": "Long-Term Ethical Orientation",
+    "scoringKey": "Best response: C. C=3,B=2,D=1,A=0",
+    "tests": "Long-term integrity over short-term metric pressure",
+    "referenceBase": "Epitude 'Purity of Business'; Freeman Stakeholder Theory",
+    "lowerScoreSignal": "A=metric tyranny over integrity",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Take it — targets are non-negotiable",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Refuse, find another way to close the gap",
+        "points": 2
+      },
+      {
+        "letter": "C",
+        "text": "Raise the long-term risk honestly with decision-makers, advocate for a different approach",
+        "points": 3
+      },
+      {
+        "letter": "D",
+        "text": "Take it now, repair trust later",
+        "points": 1
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "T-09",
+    "section": "T",
+    "format": "Likert",
+    "stem": "My work feels like an expression of who I am, not just a role I perform.",
+    "subconstruct": "Wholeness/Authenticity",
+    "scoringKey": "Best response: High=stronger. 1-5 as marked",
+    "tests": "Integration of identity and role",
+    "referenceBase": "Zohar SQ Principle 1; Frankl",
+    "lowerScoreSignal": "Low = role-performance without identity integration",
+    "responseType": "likert5",
+    "maxPoints": 5
+  },
+  {
+    "id": "T-10",
+    "section": "T",
+    "format": "Values Dilemma",
+    "stem": "Your organization profits in a community it gives little back to. You're asked if you'd advocate for a community program. You would:",
+    "subconstruct": "Social Responsibility",
+    "scoringKey": "Best response: B. B=3,C=1,A/D=0",
+    "tests": "Integrating commercial and social logic",
+    "referenceBase": "Epitude 'Learn, Earn, Return'; ESG Frameworks",
+    "lowerScoreSignal": "D=fearful avoidance of values-driven stance",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Decline — not the business's job",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Build a case showing how it supports long-term sustainability, advocate internally",
+        "points": 3
+      },
+      {
+        "letter": "C",
+        "text": "Make a personal contribution instead, leave the org out of it",
+        "points": 1
+      },
+      {
+        "letter": "D",
+        "text": "Stay quiet — advocating may look unfocused on business",
+        "points": 0
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "T-11",
+    "section": "T",
+    "format": "Likert",
+    "stem": "I bring full attention to conversations rather than being mentally elsewhere.",
+    "subconstruct": "Mindful Presence",
+    "scoringKey": "Best response: High=stronger. 1-5 as marked",
+    "tests": "Quality of presence in interactions",
+    "referenceBase": "Kabat-Zinn MBSR; Siegel Mindsight",
+    "lowerScoreSignal": "Low = listening gaps, relationship shallowness",
+    "responseType": "likert5",
+    "maxPoints": 5
+  },
+  {
+    "id": "T-12",
+    "section": "T",
+    "format": "Values Dilemma",
+    "stem": "A colleague underperforming due to a personal tragedy needs both support and continued output. You would:",
+    "subconstruct": "Compassion with Accountability",
+    "scoringKey": "Best response: C. C=3,A/B=1,D=0",
+    "tests": "Holding compassion AND accountability together",
+    "referenceBase": "Brown 'Clear is Kind'; Greenleaf",
+    "lowerScoreSignal": "D=dehumanizing avoidance",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Apply standard process unchanged — exceptions set precedent",
+        "points": 1
+      },
+      {
+        "letter": "B",
+        "text": "Pause all expectations indefinitely",
+        "points": 1
+      },
+      {
+        "letter": "C",
+        "text": "Have a real conversation, adjust near-term expectations thoughtfully, support a paced return",
+        "points": 3
+      },
+      {
+        "letter": "D",
+        "text": "Quietly reassign their work permanently, avoid the conversation",
+        "points": 0
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "T-13",
+    "section": "T",
+    "format": "Likert",
+    "stem": "I can find meaning or growth even in painful professional experiences.",
+    "subconstruct": "Growth Through Adversity",
+    "scoringKey": "Best response: High=stronger. 1-5 as marked",
+    "tests": "Post-traumatic growth orientation",
+    "referenceBase": "Zohar SQ Principle 11; Frankl Tragic Triad",
+    "lowerScoreSignal": "Low = adversity felt as purely negative",
+    "responseType": "likert5",
+    "maxPoints": 5
+  },
+  {
+    "id": "T-14",
+    "section": "T",
+    "format": "Values Dilemma",
+    "stem": "In a high-visibility setting, the 'expected' behavior would require acting against your genuine view. You would:",
+    "subconstruct": "Authentic Expression",
+    "scoringKey": "Best response: C. C=3,B=2,D=1,A=0",
+    "tests": "Authenticity calibrated for context, not suppressed or blunt",
+    "referenceBase": "George Authentic Leadership; Zohar Spontaneity",
+    "lowerScoreSignal": "A=value suppression for social fit",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Conform to expectations",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "State your genuine view fully, even if it creates visible tension",
+        "points": 2
+      },
+      {
+        "letter": "C",
+        "text": "Express your real perspective in a calibrated, constructive way within the context",
+        "points": 3
+      },
+      {
+        "letter": "D",
+        "text": "Stay neutral, withhold your view",
+        "points": 1
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "T-15",
+    "section": "T",
+    "format": "Likert",
+    "stem": "I'm energized, not just tolerant, when working with people who think very differently from me.",
+    "subconstruct": "Diversity Appreciation",
+    "scoringKey": "Best response: High=stronger. 1-5 as marked",
+    "tests": "Active valuing of cognitive/cultural diversity",
+    "referenceBase": "Zohar SQ Principle 6; McKinsey Diversity Wins",
+    "lowerScoreSignal": "Low = homophily bias, limits innovation",
+    "responseType": "likert5",
+    "maxPoints": 5
+  },
+  {
+    "id": "T-16",
+    "section": "T",
+    "format": "Values Dilemma",
+    "stem": "You're offered a high-status, high-compensation path OR a lower-paid path with direct societal impact. You would:",
+    "subconstruct": "Legacy vs Accumulation",
+    "scoringKey": "Best response: C. C=3,B=2,A/D=1",
+    "tests": "Seeking integration over forced binary choice",
+    "referenceBase": "Epitude 'Learn, Earn, Return'; Zohar Vision-Led",
+    "lowerScoreSignal": "D=accumulation mindset without mission",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Choose status/compensation — broadest institutional influence",
+        "points": 1
+      },
+      {
+        "letter": "B",
+        "text": "Choose impact directly",
+        "points": 2
+      },
+      {
+        "letter": "C",
+        "text": "Explore whether both can be integrated — shape either path to include real contribution",
+        "points": 3
+      },
+      {
+        "letter": "D",
+        "text": "Choose whichever builds your capability fastest",
+        "points": 1
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "T-17",
+    "section": "T",
+    "format": "Likert",
+    "stem": "Facing a hard decision, I have a clear internal sense of what's right, independent of what's popular or safest for me.",
+    "subconstruct": "Inner Compass Clarity",
+    "scoringKey": "Best response: High=stronger. 1-5; pairs w/T-03",
+    "tests": "Internal moral reference point under pressure",
+    "referenceBase": "Kohlberg Stage 6; George Moral Compass",
+    "lowerScoreSignal": "Low = externally-referenced values, social desirability risk",
+    "responseType": "likert5",
+    "maxPoints": 5
+  },
+  {
+    "id": "T-18",
+    "section": "T",
+    "format": "Values Dilemma",
+    "stem": "An expansion (legally cleared) would create jobs but displace a community from land they've long occupied. You would:",
+    "subconstruct": "Human-Centred Ethics",
+    "scoringKey": "Best response: C. C=3,B=1,A/D=0",
+    "tests": "Legal is the floor, not the ceiling, of ethics",
+    "referenceBase": "Freeman Stakeholder Theory; UNDRIP",
+    "lowerScoreSignal": "A='legal=ethical' fallacy; D=manages optics not impact",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Proceed — legal clearance sets the standard",
+        "points": 0
+      },
+      {
+        "letter": "B",
+        "text": "Halt entirely regardless of clearance",
+        "points": 1
+      },
+      {
+        "letter": "C",
+        "text": "Engage the community directly, explore accommodation, advocate for a solution serving both interests",
+        "points": 3
+      },
+      {
+        "letter": "D",
+        "text": "Hire PR/community-relations to manage perception",
+        "points": 0
+      }
+    ],
+    "maxPoints": 3
+  },
+  {
+    "id": "T-19",
+    "section": "T",
+    "format": "Likert",
+    "stem": "I experience my work as a calling, not merely a job or career stage.",
+    "subconstruct": "Sense of Calling",
+    "scoringKey": "Best response: High=stronger. 1-5 as marked",
+    "tests": "Deepest form of work-alignment",
+    "referenceBase": "Zohar SQ Principle 12; Wrzesniewski Job-Career-Calling",
+    "lowerScoreSignal": "Low = transactional role orientation",
+    "responseType": "likert5",
+    "maxPoints": 5
+  },
+  {
+    "id": "T-20",
+    "section": "T",
+    "format": "Values Dilemma",
+    "stem": "At a high point of freedom/choice in your path, which best reflects conscious decision-making?",
+    "subconstruct": "Purpose Discernment",
+    "scoringKey": "Best response: D. D=3,B/C=2,A=1",
+    "tests": "Purpose is personally discerned, not externally prescribed",
+    "referenceBase": "Frankl — meaning is discovered not prescribed; Zohar Vision-Led",
+    "lowerScoreSignal": "A=assumes scale equals impact; B/C noble but prescriptive",
+    "responseType": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "text": "The most prestigious/influential option available",
+        "points": 1
+      },
+      {
+        "letter": "B",
+        "text": "Full-time mentoring of underserved emerging talent",
+        "points": 2
+      },
+      {
+        "letter": "C",
+        "text": "Building something addressing a problem you're personally passionate about",
+        "points": 2
+      },
+      {
+        "letter": "D",
+        "text": "Whichever path most genuinely aligns with YOUR purpose — not a hierarchy of 'higher' callings",
+        "points": 3
+      }
+    ],
+    "maxPoints": 3
+  }
+]

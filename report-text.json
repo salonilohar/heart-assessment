@@ -1,0 +1,58 @@
+{
+  "_comment": "This file controls every word of interpretation text in the final report. Structure: reportText.sections.<SECTION>.<BAND LABEL> gives {headline, body}. reportText.composite.<BAND LABEL> gives the overall summary. strengthsLibrary and growthLibrary are pulled from automatically based on which sections scored highest/lowest. Edit any string below directly — no code changes required.",
+
+  "sections": {
+    "H": {
+      "Developmental": { "headline": "Analytical reasoning is still forming under pressure.", "body": "Responses suggest a preference for intuitive or familiar approaches over structured analysis when facing complex or ambiguous problems. This is common and highly trainable — the opportunity is to slow down decision-making just enough to test assumptions before acting on them." },
+      "Emerging": { "headline": "Foundational critical thinking is present but inconsistent.", "body": "There is capability to reason through problems methodically, but it may not yet be a default response under time pressure or unfamiliar conditions. Strengthening structured frameworks for decision-making would help this translate more reliably into practice." },
+      "Proficient": { "headline": "Solid, dependable analytical thinking.", "body": "A consistent capacity to break down problems, weigh evidence, and reach sound conclusions is evident. This is a stable foundation for handling operational complexity, with room to grow into more ambiguous, high-stakes analytical challenges." },
+      "Advanced": { "headline": "Strong critical and analytical reasoning.", "body": "Responses reflect confident, structured thinking even under complexity or incomplete information. This level of analytical maturity supports sound judgment in high-stakes or fast-moving situations." },
+      "Transformational": { "headline": "Exceptional analytical clarity under pressure.", "body": "Responses consistently demonstrate rigorous, structured reasoning even in ambiguous or high-pressure scenarios — a rare and valuable capability that likely serves as a stabilizing force for teams navigating complexity." }
+    },
+    "E": {
+      "Developmental": { "headline": "Emotional regulation and empathy are early in development.", "body": "Responses suggest emotional reactions may currently outweigh reflective regulation, especially under interpersonal pressure. Building simple, repeatable practices for pausing before reacting can meaningfully shift this over time." },
+      "Emerging": { "headline": "Emotional self-awareness is developing.", "body": "There are signs of growing awareness of one's own emotional states and triggers, though translating that awareness into consistent regulation and empathetic response under pressure is still a work in progress." },
+      "Proficient": { "headline": "Reliable emotional self-management.", "body": "A good working capacity to notice, name, and manage emotional responses is evident, along with genuine empathy for others. This supports steady interpersonal functioning, with further growth available in higher-stakes emotional situations." },
+      "Advanced": { "headline": "Strong emotional intelligence under pressure.", "body": "Responses reflect a mature ability to stay composed, read emotional undercurrents accurately, and respond with empathy even in charged situations — a genuine asset in leadership and team contexts." },
+      "Transformational": { "headline": "Exceptional emotional mastery.", "body": "Responses consistently show composure, deep empathetic accuracy, and skillful emotional regulation even under significant interpersonal or situational pressure — the kind of emotional steadiness others rely on." }
+    },
+    "A": {
+      "Developmental": { "headline": "Situational judgment is still forming.", "body": "Responses to real-world scenarios suggest decision-making under ambiguity or pressure may default to the most familiar option rather than the most effective one. Practicing structured decision frameworks in low-stakes situations can build this muscle." },
+      "Emerging": { "headline": "Reasonable judgment with room to sharpen.", "body": "There is a workable instinct for action in most scenarios, though responses suggest judgment may not yet consistently account for second-order consequences or stakeholder impact." },
+      "Proficient": { "headline": "Sound, dependable judgment in action.", "body": "A consistent ability to translate assessment of a situation into an appropriate, well-calibrated action is evident. This is a strong operational foundation, with growth available in higher-ambiguity or higher-stakes scenarios." },
+      "Advanced": { "headline": "Strong decisive judgment.", "body": "Responses reflect confident, well-reasoned decision-making that balances urgency with consideration of broader consequences — a hallmark of effective, trusted action-takers." },
+      "Transformational": { "headline": "Exceptional situational judgment.", "body": "Responses consistently demonstrate decisive, well-calibrated action even in complex or high-stakes scenarios, balancing speed with foresight in a way that is rare and highly valuable." }
+    },
+    "R": {
+      "Developmental": { "headline": "Reflective and systems thinking is an emerging area.", "body": "Responses suggest a tendency to focus on immediate, concrete factors rather than stepping back to see broader patterns or long-term implications. Deliberately building in time for reflection before decisions can help develop this." },
+      "Emerging": { "headline": "Some capacity for strategic reflection.", "body": "There are signs of ability to think beyond the immediate moment, though this may not yet be a consistent habit, particularly regarding intellectual humility and openness to being wrong." },
+      "Proficient": { "headline": "Solid strategic and reflective capacity.", "body": "A good ability to consider systems, patterns, and longer time horizons is evident, alongside reasonable openness to reconsidering one's own views. This supports sound strategic thinking." },
+      "Advanced": { "headline": "Strong strategic thinking and intellectual humility.", "body": "Responses reflect genuine comfort holding complexity, questioning one's own assumptions, and thinking several steps ahead — traits strongly associated with effective long-term leadership." },
+      "Transformational": { "headline": "Exceptional reflective and strategic depth.", "body": "Responses consistently show rare intellectual humility combined with sophisticated systems-level thinking — the capacity to hold complexity and remain genuinely open to being wrong while still acting decisively." }
+    },
+    "T": {
+      "Developmental": { "headline": "Values clarity and sense of purpose are still forming.", "body": "Responses suggest personal values or a clear inner compass may not yet be well-articulated, which can make difficult ethical trade-offs harder to navigate confidently. Reflecting deliberately on core values in calmer moments can help." },
+      "Emerging": { "headline": "Developing values clarity.", "body": "There is some sense of guiding values or purpose, though it may not yet be consistently accessible under pressure or when facing genuine ethical tension." },
+      "Proficient": { "headline": "Reasonably clear values orientation.", "body": "A workable sense of personal values and purpose is evident, providing a decent anchor during difficult decisions, with room to deepen this clarity further." },
+      "Advanced": { "headline": "Strong values clarity and integrity.", "body": "Responses reflect a well-articulated set of personal values that reliably inform behavior, even under ethical tension or pressure to compromise." },
+      "Transformational": { "headline": "Exceptional values-driven clarity.", "body": "Responses consistently reflect a deeply examined, stable sense of purpose and values that holds firm even under significant pressure — a rare source of grounded, principled leadership." }
+    }
+  },
+
+  "composite": {
+    "Developmental": { "headline": "An early-stage profile with substantial room to grow across dimensions.", "body": "This profile suggests foundational capabilities across the five HEART dimensions are still forming. This is not unusual and is highly responsive to deliberate development — the recommendation is to focus growth energy on the one or two lowest-scoring sections first rather than attempting to improve everything simultaneously." },
+    "Emerging": { "headline": "A developing profile with clear areas of relative strength to build from.", "body": "This profile shows uneven development across the five dimensions — some genuine capability alongside areas that would benefit from focused attention. Leveraging the stronger sections while deliberately practicing the weaker ones is the most efficient path forward." },
+    "Proficient": { "headline": "A well-rounded, dependable profile.", "body": "This profile reflects solid, functional capability across most or all of the five HEART dimensions. This is a strong operational base for leadership responsibility, with clear room to sharpen specific dimensions into genuine strengths." },
+    "Advanced": { "headline": "A strong, well-integrated leadership profile.", "body": "This profile reflects consistently strong capability across the five dimensions, with the head, heart, hands, and inner compass working in reasonable alignment. This level of integration typically supports effective leadership across a range of situations." },
+    "Transformational": { "headline": "An exceptional, highly integrated profile.", "body": "This profile reflects rare, consistently high capability across all five HEART dimensions. Profiles at this level typically indicate someone who can be relied upon to think clearly, feel accurately, act decisively, reflect honestly, and hold to their values under genuine pressure." }
+  },
+
+  "sectionShortNames": {
+    "H": "Head", "E": "Emotional", "A": "Action", "R": "Reflective", "T": "Transcendent"
+  },
+
+  "validityNotice": {
+    "clear": "Your response pattern showed consistency across the built-in cross-check items, supporting confidence in this profile.",
+    "flagged": "Your responses to a small number of paired cross-check items showed some divergence. This can happen for many reasons (e.g. context-dependent behavior, or simply reading pace) and does not invalidate the report — but the profile below should be read as directional rather than definitive, and a follow-up conversation is recommended for a fuller picture."
+  }
+}

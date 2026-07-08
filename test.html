@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HEART Assessment — In Progress</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="ledger-mark"><span id="ledger-section-label">Epitude · HEART Framework</span></div>
+
+<div class="topbar">
+  <div class="brand">HEART <small>Assessment in progress</small></div>
+  <div class="timer" id="timer-display">--:--</div>
+</div>
+<div class="section-rail" id="section-rail"></div>
+
+<div class="container" id="question-container">
+  <!-- Question renders here -->
+</div>
+
+<div class="nav-bar">
+  <button class="btn btn-secondary" id="btn-prev">← Previous</button>
+  <span class="progress-note" id="progress-note">Question 1 of 100</span>
+  <button class="btn btn-primary" id="btn-next">Next →</button>
+</div>
+
+<!-- Confirm-submit modal -->
+<div id="submit-modal" style="display:none; position:fixed; inset:0; background:rgba(11,18,32,0.7); z-index:100; align-items:center; justify-content:center;">
+  <div style="background:#fff; max-width:480px; width:92%; padding:36px; border-radius:var(--radius);">
+    <h3 style="font-size:22px; margin-bottom:14px;" id="modal-title">Submit your assessment?</h3>
+    <p id="modal-body" style="font-size:14.5px; color:var(--ink-soft); line-height:1.6;"></p>
+    <div style="display:flex; gap:12px; margin-top:26px; justify-content:flex-end;">
+      <button class="btn btn-secondary" id="btn-cancel-submit">Continue answering</button>
+      <button class="btn btn-gold" id="btn-confirm-submit">Submit now</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/timer.js"></script>
+<script src="js/test-controller.js"></script>
+<script src="js/scoring-engine.js"></script>
+<script>
+(async function() {
+  const [questions, config] = await Promise.all([
+    fetch('data/questions.json').then(r => r.json()),
+    fetch('data/scoring-config.json').then(r => r.json())
+  ]);
+
+  const taker = JSON.parse(sessionStorage.getItem('heart_taker_info') || 'null');
+  if (!taker || !taker.name) {
+    window.location.href = 'index.html';
+    return;
+  }
+
+  const controller = new TestController(questions);
+  const sectionOrder = ['H', 'E', 'A', 'R', 'T'];
+
+  // ---------- Section progress rail ----------
+  function renderRail() {
+    const rail = document.getElementById('section-rail');
+    rail.innerHTML = '';
+    const currentSection = controller.currentQuestion.section;
+    const progress = controller.sectionProgress();
+    sectionOrder.forEach(sec => {
+      const seg = document.createElement('div');
+      seg.className = 'seg';
+      if (sec === currentSection) seg.classList.add('current');
+      const pct = progress[sec].answered / progress[sec].total;
+      if (pct >= 1) seg.classList.add('done');
+      const fill = document.createElement('div');
+      fill.className = 'fill';
+      fill.style.transform = `scaleX(${pct})`;
+      seg.appendChild(fill);
+      rail.appendChild(seg);
+    });
+  }
+
+  // ---------- Timer ----------
+  const timerDisplay = document.getElementById('timer-display');
+  const timer = new AssessmentTimer(config.timerMinutes, (remaining) => {
+    timerDisplay.textContent = AssessmentTimer.formatTime(remaining);
+    if (remaining <= 300) timerDisplay.classList.add('warning'); // last 5 min
+  }, () => {
+    submitAssessment(true); // auto-submit on expiry
+  });
+  timer.start();
+
+  // ---------- Question rendering ----------
+  const sectionNames = {
+    H: 'Head Intelligence', E: 'Emotional Intelligence', A: 'Action Intelligence',
+    R: 'Reflective Intelligence', T: 'Transcendent Intelligence'
+  };
+
+  function renderQuestion() {
+    const q = controller.currentQuestion;
+    document.getElementById('ledger-section-label').textContent =
+      `${sectionNames[q.section]} · Item ${q.id}`;
+
+    const container = document.getElementById('question-container');
+    const existing = controller.getAnswer(q.id);
+
+    let optionsHtml = '';
+    if (q.responseType === 'mcq') {
+      optionsHtml = '<div class="options">' + q.options.map(o => `
+        <div class="option ${existing === o.letter ? 'selected' : ''}" data-letter="${o.letter}">
+          <div class="letter">${o.letter}</div>
+          <div class="text">${escapeHtml(o.text)}</div>
+        </div>
+      `).join('') + '</div>';
+    } else if (q.responseType === 'likert5') {
+      optionsHtml = '<div class="likert-scale">' + [1,2,3,4,5].map(n => `
+        <div class="likert-option ${Number(existing) === n ? 'selected' : ''}" data-value="${n}">
+          <div class="num">${n}</div>
+          <div class="lbl">${config.likertScale[n]}</div>
+        </div>
+      `).join('') + '</div>';
+    }
+
+    container.innerHTML = `
+      <div class="question-meta">
+        <span class="item-code">${q.id}</span>
+        <span class="item-format">${q.format}</span>
+      </div>
+      <div class="question-stem">${escapeHtml(q.stem)}</div>
+      ${optionsHtml}
+    `;
+
+    // wire up click handlers
+    if (q.responseType === 'mcq') {
+      container.querySelectorAll('.option').forEach(el => {
+        el.addEventListener('click', () => {
+          controller.setAnswer(q.id, el.dataset.letter);
+          renderQuestion();
+          renderRail();
+          updateNav();
+        });
+      });
+    } else {
+      container.querySelectorAll('.likert-option').forEach(el => {
+        el.addEventListener('click', () => {
+          controller.setAnswer(q.id, Number(el.dataset.value));
+          renderQuestion();
+          renderRail();
+          updateNav();
+        });
+      });
+    }
+
+    updateNav();
+    renderRail();
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  }
+
+  function updateNav() {
+    document.getElementById('progress-note').textContent =
+      `Question ${controller.currentIndex + 1} of ${controller.total} · ${controller.answeredCount} answered`;
+    document.getElementById('btn-prev').disabled = controller.currentIndex === 0;
+    const isLast = controller.currentIndex === controller.total - 1;
+    document.getElementById('btn-next').textContent = isLast ? 'Review & Submit' : 'Next →';
+  }
+
+  function escapeHtml(str) {
+    const div = document.createElement('div');
+    div.textContent = str;
+    return div.innerHTML;
+  }
+
+  // ---------- Navigation ----------
+  document.getElementById('btn-prev').addEventListener('click', () => {
+    controller.previous();
+    renderQuestion();
+  });
+
+  document.getElementById('btn-next').addEventListener('click', () => {
+    const isLast = controller.currentIndex === controller.total - 1;
+    if (isLast) {
+      openSubmitModal(false);
+    } else {
+      controller.next();
+      renderQuestion();
+    }
+  });
+
+  // ---------- Submit modal ----------
+  const modal = document.getElementById('submit-modal');
+  function openSubmitModal(isAutoSubmit) {
+    const unanswered = controller.unansweredIds.length;
+    document.getElementById('modal-title').textContent =
+      isAutoSubmit ? 'Time is up' : 'Submit your assessment?';
+    document.getElementById('modal-body').textContent = isAutoSubmit
+      ? 'Your 60-minute window has ended. The assessment will submit automatically with your current answers.'
+      : unanswered > 0
+        ? `You have ${unanswered} unanswered question${unanswered === 1 ? '' : 's'}. You may continue answering, or submit as-is — unanswered items will be scored as zero.`
+        : 'All 100 items are answered. Submitting will finalize your responses and generate your report.';
+    document.getElementById('btn-cancel-submit').style.display = isAutoSubmit ? 'none' : 'inline-block';
+    modal.style.display = 'flex';
+  }
+
+  document.getElementById('btn-cancel-submit').addEventListener('click', () => {
+    modal.style.display = 'none';
+  });
+
+  document.getElementById('btn-confirm-submit').addEventListener('click', () => {
+    submitAssessment(false);
+  });
+
+  function submitAssessment(isAuto) {
+    const result = ScoringEngine.scoreAttempt(questions, controller.answers, config);
+    const payload = {
+      taker,
+      answers: controller.answers,
+      result,
+      autoSubmitted: !!isAuto,
+      submittedAt: new Date().toISOString()
+    };
+    sessionStorage.setItem('heart_last_result', JSON.stringify(payload));
+    timer.clear();
+    controller.clear();
+    window.location.href = 'report.html';
+  }
+
+  // Warn before accidental tab close mid-test
+  window.addEventListener('beforeunload', (e) => {
+    e.preventDefault();
+    e.returnValue = '';
+  });
+
+  renderQuestion();
+})();
+</script>
+
+</body>
+</html>
